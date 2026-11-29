@@ -1,0 +1,330 @@
+[
+  {
+    "id": "f1-2027-01-sakhir",
+    "round": 1,
+    "name": "GP von Bahrain",
+    "circuit": "bahrain",
+    "layout": "gp",
+    "start": "2027-03-12",
+    "end": "2027-03-14",
+    "format": "sprint",
+    "status": "scheduled",
+    "notes": [
+      "__ME__"
+    ],
+    "sessions": []
+  },
+  {
+    "id": "f1-2027-02-dschidda",
+    "round": 2,
+    "name": "GP von Saudi-Arabien",
+    "circuit": "jeddah",
+    "layout": "gp",
+    "start": "2027-03-19",
+    "end": "2027-03-21",
+    "format": "standard",
+    "status": "scheduled",
+    "notes": [
+      "__ME__"
+    ],
+    "sessions": []
+  },
+  {
+    "id": "f1-2027-03-melbourne",
+    "round": 3,
+    "name": "GP von Australien",
+    "circuit": "albert-park",
+    "layout": "gp",
+    "start": "2027-04-02",
+    "end": "2027-04-04",
+    "format": "sprint",
+    "status": "scheduled",
+    "notes": [],
+    "sessions": []
+  },
+  {
+    "id": "f1-2027-04-suzuka",
+    "round": 4,
+    "name": "GP von Japan",
+    "circuit": "suzuka",
+    "layout": "gp",
+    "start": "2027-04-09",
+    "end": "2027-04-11",
+    "format": "sprint",
+    "status": "scheduled",
+    "notes": [],
+    "sessions": []
+  },
+  {
+    "id": "f1-2027-05-shanghai",
+    "round": 5,
+    "name": "GP von China",
+    "circuit": "shanghai",
+    "layout": "gp",
+    "start": "2027-04-16",
+    "end": "2027-04-18",
+    "format": "standard",
+    "status": "scheduled",
+    "notes": [],
+    "sessions": []
+  },
+  {
+    "id": "f1-2027-06-miami",
+    "round": 6,
+    "name": "GP von Miami",
+    "circuit": "miami",
+    "layout": "gp",
+    "start": "2027-04-30",
+    "end": "2027-05-02",
+    "format": "standard",
+    "status": "scheduled",
+    "notes": [],
+    "sessions": []
+  },
+  {
+    "id": "f1-2027-07-montreal",
+    "round": 7,
+    "name": "GP von Kanada",
+    "circuit": "villeneuve",
+    "layout": "gp",
+    "start": "2027-05-21",
+    "end": "2027-05-23",
+    "format": "sprint",
+    "status": "scheduled",
+    "notes": [],
+    "sessions": []
+  },
+  {
+    "id": "f1-2027-08-monte-carlo",
+    "round": 8,
+    "name": "GP von Monaco",
+    "circuit": "monaco",
+    "layout": "gp",
+    "start": "2027-06-04",
+    "end": "2027-06-06",
+    "format": "sprint",
+    "status": "scheduled",
+    "notes": [
+      "Erster Sprint in Monaco"
+    ],
+    "sessions": []
+  },
+  {
+    "id": "f1-2027-09-portimao",
+    "round": 9,
+    "name": "GP von Portugal",
+    "circuit": "portimao",
+    "layout": "gp",
+    "start": "2027-06-18",
+    "end": "2027-06-20",
+    "format": "standard",
+    "status": "scheduled",
+    "notes": [
+      "Rückkehr seit 2021"
+    ],
+    "sessions": []
+  },
+  {
+    "id": "f1-2027-10-silverstone",
+    "round": 10,
+    "name": "GP von Großbritannien",
+    "circuit": "silverstone",
+    "layout": "gp",
+    "start": "2027-07-02",
+    "end": "2027-07-04",
+    "format": "sprint",
+    "status": "scheduled",
+    "notes": [],
+    "sessions": []
+  },
+  {
+    "id": "f1-2027-11-spielberg",
+    "round": 11,
+    "name": "GP von Österreich",
+    "circuit": "red-bull-ring",
+    "layout": "gp",
+    "start": "2027-07-09",
+    "end": "2027-07-11",
+    "format": "standard",
+    "status": "scheduled",
+    "notes": [],
+    "sessions": []
+  },
+  {
+    "id": "f1-2027-12-stavelot",
+    "round": 12,
+    "name": "GP von Belgien",
+    "circuit": "spa",
+    "layout": "gp",
+    "start": "2027-07-23",
+    "end": "2027-07-25",
+    "format": "standard",
+    "status": "scheduled",
+    "notes": [],
+    "sessions": []
+  },
+  {
+    "id": "f1-2027-13-mogyorod",
+    "round": 13,
+    "name": "GP von Ungarn",
+    "circuit": "hungaroring",
+    "layout": "gp",
+    "start": "2027-07-30",
+    "end": "2027-08-01",
+    "format": "standard",
+    "status": "scheduled",
+    "notes": [],
+    "sessions": []
+  },
+  {
+    "id": "f1-2027-14-monza",
+    "round": 14,
+    "name": "GP von Italien",
+    "circuit": "monza",
+    "layout": "gp",
+    "start": "2027-09-03",
+    "end": "2027-09-05",
+    "format": "sprint",
+    "status": "scheduled",
+    "notes": [],
+    "sessions": []
+  },
+  {
+    "id": "f1-2027-15-madrid",
+    "round": 15,
+    "name": "GP von Spanien",
+    "circuit": "madring",
+    "layout": "gp",
+    "start": "2027-09-10",
+    "end": "2027-09-12",
+    "format": "standard",
+    "status": "scheduled",
+    "notes": [],
+    "sessions": []
+  },
+  {
+    "id": "f1-2027-16-baku",
+    "round": 16,
+    "name": "GP von Aserbaidschan",
+    "circuit": "baku",
+    "layout": "gp",
+    "start": "2027-09-24",
+    "end": "2027-09-26",
+    "format": "standard",
+    "status": "scheduled",
+    "notes": [],
+    "sessions": []
+  },
+  {
+    "id": "f1-2027-17-istanbul",
+    "round": 17,
+    "name": "GP der Türkei",
+    "circuit": "istanbul",
+    "layout": "gp",
+    "start": "2027-10-01",
+    "end": "2027-10-03",
+    "format": "standard",
+    "status": "scheduled",
+    "notes": [
+      "Rückkehr seit 2021"
+    ],
+    "sessions": []
+  },
+  {
+    "id": "f1-2027-18-singapur",
+    "round": 18,
+    "name": "GP von Singapur",
+    "circuit": "marina-bay",
+    "layout": "gp",
+    "start": "2027-10-08",
+    "end": "2027-10-10",
+    "format": "standard",
+    "status": "scheduled",
+    "notes": [],
+    "sessions": []
+  },
+  {
+    "id": "f1-2027-19-austin",
+    "round": 19,
+    "name": "GP der USA",
+    "circuit": "cota",
+    "layout": "gp",
+    "start": "2027-10-22",
+    "end": "2027-10-24",
+    "format": "standard",
+    "status": "scheduled",
+    "notes": [],
+    "sessions": []
+  },
+  {
+    "id": "f1-2027-20-mexiko-stadt",
+    "round": 20,
+    "name": "GP von Mexiko",
+    "circuit": "mexico-city",
+    "layout": "gp",
+    "start": "2027-10-29",
+    "end": "2027-10-31",
+    "format": "standard",
+    "status": "scheduled",
+    "notes": [],
+    "sessions": []
+  },
+  {
+    "id": "f1-2027-21-sao-paulo",
+    "round": 21,
+    "name": "GP von São Paulo",
+    "circuit": "interlagos",
+    "layout": "gp",
+    "start": "2027-11-05",
+    "end": "2027-11-07",
+    "format": "sprint",
+    "status": "scheduled",
+    "notes": [],
+    "sessions": []
+  },
+  {
+    "id": "f1-2027-22-las-vegas",
+    "round": 22,
+    "name": "GP von Las Vegas",
+    "circuit": "las-vegas",
+    "layout": "gp",
+    "start": "2027-11-18",
+    "end": "2027-11-20",
+    "format": "standard",
+    "status": "scheduled",
+    "notes": [
+      "Rennen am Samstag"
+    ],
+    "sessions": []
+  },
+  {
+    "id": "f1-2027-23-lusail",
+    "round": 23,
+    "name": "GP von Katar",
+    "circuit": "lusail",
+    "layout": "gp",
+    "start": "2027-12-03",
+    "end": "2027-12-05",
+    "format": "sprint",
+    "status": "scheduled",
+    "notes": [
+      "__ME__"
+    ],
+    "sessions": []
+  },
+  {
+    "id": "f1-2027-24-abu-dhabi",
+    "round": 24,
+    "name": "GP von Abu Dhabi",
+    "circuit": "yas-marina",
+    "layout": "gp",
+    "start": "2027-12-10",
+    "end": "2027-12-12",
+    "format": "sprint",
+    "status": "scheduled",
+    "notes": [
+      "__ME__"
+    ],
+    "sessions": []
+  }
+]

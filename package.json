@@ -1,0 +1,15 @@
+{
+  "name": "rennkalender",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Interaktiver Rennkalender für Formel 1, MotoGP und WEC",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "test": "node --test \"tests/*.test.mjs\"",
+    "validate": "node scripts/validate.mjs",
+    "fetch:f1": "node scripts/fetch-f1.mjs",
+    "check": "npm run validate && npm test"
+  },
+  "engines": { "node": ">=20" }
+}

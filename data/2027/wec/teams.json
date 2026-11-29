@@ -1,0 +1,12 @@
+[
+  { "id": "ferrari", "name": "Ferrari", "class": "Hypercar", "rules": "LMH", "drivers": [] },
+  { "id": "toyota", "name": "Toyota", "class": "Hypercar", "rules": "LMH", "drivers": [] },
+  { "id": "cadillac", "name": "Cadillac", "class": "Hypercar", "rules": "LMDh", "drivers": [] },
+  { "id": "bmw", "name": "BMW", "class": "Hypercar", "rules": "LMDh", "drivers": [] },
+  { "id": "alpine", "name": "Alpine", "class": "Hypercar", "rules": "LMDh", "drivers": [] },
+  { "id": "peugeot", "name": "Peugeot", "class": "Hypercar", "rules": "LMH", "drivers": [] },
+  { "id": "aston-martin", "name": "Aston Martin", "class": "Hypercar", "rules": "LMH", "drivers": [] },
+  { "id": "genesis", "name": "Genesis", "class": "Hypercar", "rules": "LMDh", "drivers": [] },
+  { "id": "ford", "name": "Ford", "class": "Hypercar", "rules": "LMDh", "debut": 2027, "drivers": [] },
+  { "id": "mclaren", "name": "McLaren", "class": "Hypercar", "rules": "LMDh", "debut": 2027, "drivers": [] }
+]

@@ -1,0 +1,13 @@
+[
+  { "id": "ducati-lenovo", "name": "Ducati Lenovo Team", "manufacturer": "Ducati", "factory": true, "drivers": [] },
+  { "id": "gresini", "name": "Gresini Racing", "manufacturer": "Ducati", "factory": false, "drivers": [] },
+  { "id": "vr46", "name": "VR46 Racing Team", "manufacturer": "Ducati", "factory": false, "drivers": [] },
+  { "id": "aprilia", "name": "Aprilia Racing", "manufacturer": "Aprilia", "factory": true, "drivers": [] },
+  { "id": "trackhouse", "name": "Trackhouse Racing", "manufacturer": "Aprilia", "factory": false, "drivers": [] },
+  { "id": "ktm-factory", "name": "Red Bull KTM Factory Racing", "manufacturer": "KTM", "factory": true, "drivers": [] },
+  { "id": "tech3", "name": "Red Bull KTM Tech3", "manufacturer": "KTM", "factory": false, "drivers": [] },
+  { "id": "honda-hrc", "name": "Honda HRC Castrol", "manufacturer": "Honda", "factory": true, "drivers": [] },
+  { "id": "lcr", "name": "LCR Honda", "manufacturer": "Honda", "factory": false, "drivers": [] },
+  { "id": "yamaha", "name": "Monster Energy Yamaha", "manufacturer": "Yamaha", "factory": true, "drivers": [] },
+  { "id": "pramac", "name": "Prima Pramac Yamaha", "manufacturer": "Yamaha", "factory": false, "drivers": [] }
+]

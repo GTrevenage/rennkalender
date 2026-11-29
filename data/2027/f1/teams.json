@@ -1,0 +1,13 @@
+[
+  { "id": "mclaren", "name": "McLaren", "powerUnit": "Mercedes", "drivers": [] },
+  { "id": "ferrari", "name": "Ferrari", "powerUnit": "Ferrari", "drivers": [] },
+  { "id": "red-bull", "name": "Red Bull Racing", "powerUnit": "Red Bull Ford", "drivers": [] },
+  { "id": "mercedes", "name": "Mercedes", "powerUnit": "Mercedes", "drivers": [] },
+  { "id": "aston-martin", "name": "Aston Martin", "powerUnit": "Honda", "drivers": [] },
+  { "id": "alpine", "name": "Alpine", "powerUnit": "Mercedes", "drivers": [] },
+  { "id": "williams", "name": "Williams", "powerUnit": "Mercedes", "drivers": [] },
+  { "id": "racing-bulls", "name": "Racing Bulls", "powerUnit": "Red Bull Ford", "drivers": [] },
+  { "id": "haas", "name": "Haas", "powerUnit": "Ferrari", "drivers": [] },
+  { "id": "audi", "name": "Audi", "powerUnit": "Audi", "drivers": [] },
+  { "id": "cadillac", "name": "Cadillac", "powerUnit": "Ferrari", "drivers": [] }
+]

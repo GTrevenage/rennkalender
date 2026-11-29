@@ -1,0 +1,62 @@
+# Rennkalender
+
+Interaktiver Kalender für **Formel 1, MotoGP und WEC**: alle Rennwochenenden einer Saison,
+Detailseiten mit Strecke und Zeitplan, Teams und automatisch berechnete Wertungen.
+
+Reines HTML, CSS und JavaScript (ES-Module), **ohne Build-Schritt und ohne Abhängigkeiten**.
+Die Daten liegen als JSON in `data/` (Format: [docs/DATEN.md](docs/DATEN.md)).
+
+## Loslegen
+
+Voraussetzung: [Node.js](https://nodejs.org) ab Version 20.
+
+```bash
+npm run dev        # Seite lokal starten → http://localhost:5173
+npm run check      # Daten prüfen + Tests laufen lassen
+npm run fetch:f1   # F1-Sessionzeiten und Ergebnisse von der Jolpica-API holen
+```
+
+Die Seite einfach per Doppelklick als Datei zu öffnen klappt nicht, weil der Browser
+JSON-Dateien dann nicht laden darf. Deshalb `npm run dev`.
+
+## Aufbau
+
+```
+index.html             Grundgerüst der Seite
+css/base.css           Basis-Styles (das eigentliche Design kommt später)
+js/main.js             Start, Zustand, Router (#/kalender, #/rennen/<id>, #/teams, #/wertung/<serie>)
+js/lib/                Logik ohne DOM: Daten laden, Datum, Wertung, .ics-Export
+js/views/              Ansichten: Kalender, Detail, Teams, Wertung, Saisonband
+data/                  alle Inhalte als JSON
+scripts/               Dev-Server, Datenprüfung, F1-Import
+tests/                 Tests für Wertung, Datenmodell, Import
+vorlagen/workflows/    GitHub-Actions-Vorlagen (vor dem ersten Push nach .github/workflows/ verschieben)
+```
+
+## Datenquellen
+
+| Serie  | Termine                 | Zeiten & Ergebnisse                                   |
+|--------|-------------------------|-------------------------------------------------------|
+| F1     | `calendar.json`         | automatisch über Jolpica (`npm run fetch:f1`)          |
+| MotoGP | `calendar.json`         | von Hand in `results.json` (keine freie API)          |
+| WEC    | `calendar.json`         | von Hand in `results.json` (keine freie API)          |
+
+## Veröffentlichen
+
+1. Die Dateien aus `vorlagen/workflows/` nach `.github/workflows/` verschieben.
+2. Repository auf GitHub anlegen und den Ordner pushen.
+3. Repo → Settings → Pages → Source: **GitHub Actions**.
+4. Jeder Push auf `main` prüft die Daten und veröffentlicht die Seite.
+   Der Workflow „F1-Daten aktualisieren“ läuft jeden Montag und committet neue Ergebnisse.
+
+## Offene Punkte
+
+- [ ] Streckenlayouts in `data/layouts/` ergänzen (siehe README dort)
+- [ ] Streckendaten prüfen; fehlend: Goiânia, Buenos Aires, Adelaide (`npm run validate` listet alles)
+- [ ] Fahrer in `teams.json` eintragen, sobald die Aufstellungen 2027 fix sind
+- [ ] WEC: Punkteregeln prüfen (Multiplikatoren, Herstellerwertung) und LMGT3-Klasse ergänzen
+- [ ] MotoGP: Session-Zeiten pflegen
+- [ ] Design
+
+Stand der Termine: offizielle Kalender von F1, MotoGP und FIA WEC, Ende November 2026 (teils vorläufig).
+Inoffizielles Fanprojekt, nicht mit den Serien verbunden.

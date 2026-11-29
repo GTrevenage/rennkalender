@@ -1,0 +1,34 @@
+{
+  "f1": {
+    "name": "Formel 1",
+    "short": "F1",
+    "color": "#e10600",
+    "standings": ["drivers", "teams"],
+    "source": "jolpica",
+    "scoring": {
+      "race": [25, 18, 15, 12, 10, 8, 6, 4, 2, 1],
+      "sprint": [8, 7, 6, 5, 4, 3, 2, 1]
+    }
+  },
+  "motogp": {
+    "name": "MotoGP",
+    "short": "MotoGP",
+    "color": "#f08c00",
+    "standings": ["drivers", "teams"],
+    "source": "manual",
+    "scoring": {
+      "race": [25, 20, 16, 13, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1],
+      "sprint": [12, 9, 7, 6, 5, 4, 3, 2, 1]
+    }
+  },
+  "wec": {
+    "name": "WEC",
+    "short": "WEC",
+    "color": "#1f6feb",
+    "standings": ["teams"],
+    "source": "manual",
+    "scoring": {
+      "race": [25, 18, 15, 12, 10, 8, 6, 4, 2, 1]
+    }
+  }
+}

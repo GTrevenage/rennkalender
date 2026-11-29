@@ -1,0 +1,599 @@
+{
+  "bahrain": {
+    "name": "Bahrain International Circuit",
+    "place": "Sakhir",
+    "country": "Bahrain",
+    "timezone": "Asia/Bahrain",
+    "layouts": {
+      "gp": {
+        "lengthKm": 5.412,
+        "turns": 15,
+        "geojson": null
+      }
+    }
+  },
+  "jeddah": {
+    "name": "Jeddah Corniche Circuit",
+    "place": "Dschidda",
+    "country": "Saudi-Arabien",
+    "timezone": "Asia/Riyadh",
+    "layouts": {
+      "gp": {
+        "lengthKm": 6.174,
+        "turns": 27,
+        "geojson": null
+      }
+    }
+  },
+  "albert-park": {
+    "name": "Albert Park Circuit",
+    "place": "Melbourne",
+    "country": "Australien",
+    "timezone": "Australia/Melbourne",
+    "layouts": {
+      "gp": {
+        "lengthKm": 5.278,
+        "turns": 14,
+        "geojson": null
+      }
+    }
+  },
+  "suzuka": {
+    "name": "Suzuka International Racing Course",
+    "place": "Suzuka",
+    "country": "Japan",
+    "timezone": "Asia/Tokyo",
+    "layouts": {
+      "gp": {
+        "lengthKm": 5.807,
+        "turns": 18,
+        "geojson": null
+      }
+    }
+  },
+  "shanghai": {
+    "name": "Shanghai International Circuit",
+    "place": "Shanghai",
+    "country": "China",
+    "timezone": "Asia/Shanghai",
+    "layouts": {
+      "gp": {
+        "lengthKm": 5.451,
+        "turns": 16,
+        "geojson": null
+      }
+    }
+  },
+  "miami": {
+    "name": "Miami International Autodrome",
+    "place": "Miami",
+    "country": "USA",
+    "timezone": "America/New_York",
+    "layouts": {
+      "gp": {
+        "lengthKm": 5.412,
+        "turns": 19,
+        "geojson": null
+      }
+    }
+  },
+  "villeneuve": {
+    "name": "Circuit Gilles Villeneuve",
+    "place": "Montreal",
+    "country": "Kanada",
+    "timezone": "America/Toronto",
+    "layouts": {
+      "gp": {
+        "lengthKm": 4.361,
+        "turns": 14,
+        "geojson": null
+      }
+    }
+  },
+  "monaco": {
+    "name": "Circuit de Monaco",
+    "place": "Monte-Carlo",
+    "country": "Monaco",
+    "timezone": "Europe/Monaco",
+    "layouts": {
+      "gp": {
+        "lengthKm": 3.337,
+        "turns": 19,
+        "geojson": null
+      }
+    }
+  },
+  "portimao": {
+    "name": "Autódromo Internacional do Algarve",
+    "place": "Portimão",
+    "country": "Portugal",
+    "timezone": "Europe/Lisbon",
+    "layouts": {
+      "gp": {
+        "lengthKm": 4.653,
+        "turns": 15,
+        "geojson": null
+      },
+      "moto": {
+        "lengthKm": 4.592,
+        "turns": 15,
+        "geojson": null
+      }
+    }
+  },
+  "silverstone": {
+    "name": "Silverstone Circuit",
+    "place": "Silverstone",
+    "country": "Großbritannien",
+    "timezone": "Europe/London",
+    "layouts": {
+      "gp": {
+        "lengthKm": 5.891,
+        "turns": 18,
+        "geojson": null
+      },
+      "moto": {
+        "lengthKm": 5.9,
+        "turns": 18,
+        "geojson": null
+      }
+    }
+  },
+  "red-bull-ring": {
+    "name": "Red Bull Ring",
+    "place": "Spielberg",
+    "country": "Österreich",
+    "timezone": "Europe/Vienna",
+    "layouts": {
+      "gp": {
+        "lengthKm": 4.318,
+        "turns": 10,
+        "geojson": null
+      },
+      "moto": {
+        "lengthKm": 4.348,
+        "turns": 10,
+        "geojson": null
+      }
+    }
+  },
+  "spa": {
+    "name": "Circuit de Spa-Francorchamps",
+    "place": "Stavelot",
+    "country": "Belgien",
+    "timezone": "Europe/Brussels",
+    "layouts": {
+      "gp": {
+        "lengthKm": 7.004,
+        "turns": 19,
+        "geojson": null
+      }
+    }
+  },
+  "hungaroring": {
+    "name": "Hungaroring",
+    "place": "Mogyoród",
+    "country": "Ungarn",
+    "timezone": "Europe/Budapest",
+    "layouts": {
+      "gp": {
+        "lengthKm": 4.381,
+        "turns": 14,
+        "geojson": null
+      }
+    }
+  },
+  "monza": {
+    "name": "Autodromo Nazionale Monza",
+    "place": "Monza",
+    "country": "Italien",
+    "timezone": "Europe/Rome",
+    "layouts": {
+      "gp": {
+        "lengthKm": 5.793,
+        "turns": 11,
+        "geojson": null
+      }
+    }
+  },
+  "madring": {
+    "name": "Madring",
+    "place": "Madrid",
+    "country": "Spanien",
+    "timezone": "Europe/Madrid",
+    "layouts": {
+      "gp": {
+        "lengthKm": 5.47,
+        "turns": null,
+        "geojson": null
+      }
+    }
+  },
+  "baku": {
+    "name": "Baku City Circuit",
+    "place": "Baku",
+    "country": "Aserbaidschan",
+    "timezone": "Asia/Baku",
+    "layouts": {
+      "gp": {
+        "lengthKm": 6.003,
+        "turns": 20,
+        "geojson": null
+      }
+    }
+  },
+  "istanbul": {
+    "name": "Istanbul Park",
+    "place": "Istanbul",
+    "country": "Türkei",
+    "timezone": "Europe/Istanbul",
+    "layouts": {
+      "gp": {
+        "lengthKm": 5.338,
+        "turns": 14,
+        "geojson": null
+      }
+    }
+  },
+  "marina-bay": {
+    "name": "Marina Bay Street Circuit",
+    "place": "Singapur",
+    "country": "Singapur",
+    "timezone": "Asia/Singapore",
+    "layouts": {
+      "gp": {
+        "lengthKm": 4.94,
+        "turns": 19,
+        "geojson": null
+      }
+    }
+  },
+  "cota": {
+    "name": "Circuit of the Americas",
+    "place": "Austin",
+    "country": "USA",
+    "timezone": "America/Chicago",
+    "layouts": {
+      "gp": {
+        "lengthKm": 5.513,
+        "turns": 20,
+        "geojson": null
+      },
+      "moto": {
+        "lengthKm": 5.513,
+        "turns": 20,
+        "geojson": null
+      }
+    }
+  },
+  "mexico-city": {
+    "name": "Autódromo Hermanos Rodríguez",
+    "place": "Mexiko-Stadt",
+    "country": "Mexiko",
+    "timezone": "America/Mexico_City",
+    "layouts": {
+      "gp": {
+        "lengthKm": 4.304,
+        "turns": 17,
+        "geojson": null
+      }
+    }
+  },
+  "interlagos": {
+    "name": "Autódromo José Carlos Pace",
+    "place": "São Paulo",
+    "country": "Brasilien",
+    "timezone": "America/Sao_Paulo",
+    "layouts": {
+      "gp": {
+        "lengthKm": 4.309,
+        "turns": 15,
+        "geojson": null
+      }
+    }
+  },
+  "las-vegas": {
+    "name": "Las Vegas Strip Circuit",
+    "place": "Las Vegas",
+    "country": "USA",
+    "timezone": "America/Los_Angeles",
+    "layouts": {
+      "gp": {
+        "lengthKm": 6.201,
+        "turns": 17,
+        "geojson": null
+      }
+    }
+  },
+  "lusail": {
+    "name": "Lusail International Circuit",
+    "place": "Lusail",
+    "country": "Katar",
+    "timezone": "Asia/Qatar",
+    "layouts": {
+      "gp": {
+        "lengthKm": 5.419,
+        "turns": 16,
+        "geojson": null
+      },
+      "moto": {
+        "lengthKm": 5.38,
+        "turns": 16,
+        "geojson": null
+      }
+    }
+  },
+  "yas-marina": {
+    "name": "Yas Marina Circuit",
+    "place": "Abu Dhabi",
+    "country": "VAE",
+    "timezone": "Asia/Dubai",
+    "layouts": {
+      "gp": {
+        "lengthKm": 5.281,
+        "turns": 16,
+        "geojson": null
+      }
+    }
+  },
+  "buriram": {
+    "name": "Chang International Circuit",
+    "place": "Buriram",
+    "country": "Thailand",
+    "timezone": "Asia/Bangkok",
+    "layouts": {
+      "moto": {
+        "lengthKm": 4.554,
+        "turns": 12,
+        "geojson": null
+      }
+    }
+  },
+  "goiania": {
+    "name": "Autódromo Internacional Ayrton Senna",
+    "place": "Goiânia",
+    "country": "Brasilien",
+    "timezone": "America/Sao_Paulo",
+    "layouts": {
+      "moto": {
+        "lengthKm": null,
+        "turns": null,
+        "geojson": null
+      }
+    }
+  },
+  "buenos-aires": {
+    "name": "Autódromo Oscar y Juan Gálvez",
+    "place": "Buenos Aires",
+    "country": "Argentinien",
+    "timezone": "America/Argentina/Buenos_Aires",
+    "layouts": {
+      "moto": {
+        "lengthKm": null,
+        "turns": null,
+        "geojson": null
+      }
+    }
+  },
+  "jerez": {
+    "name": "Circuito de Jerez",
+    "place": "Jerez",
+    "country": "Spanien",
+    "timezone": "Europe/Madrid",
+    "layouts": {
+      "moto": {
+        "lengthKm": 4.423,
+        "turns": 13,
+        "geojson": null
+      }
+    }
+  },
+  "le-mans-bugatti": {
+    "name": "Circuit Bugatti",
+    "place": "Le Mans",
+    "country": "Frankreich",
+    "timezone": "Europe/Paris",
+    "layouts": {
+      "moto": {
+        "lengthKm": 4.185,
+        "turns": 14,
+        "geojson": null
+      }
+    }
+  },
+  "mugello": {
+    "name": "Autodromo del Mugello",
+    "place": "Scarperia",
+    "country": "Italien",
+    "timezone": "Europe/Rome",
+    "layouts": {
+      "moto": {
+        "lengthKm": 5.245,
+        "turns": 15,
+        "geojson": null
+      }
+    }
+  },
+  "catalunya": {
+    "name": "Circuit de Barcelona-Catalunya",
+    "place": "Montmeló",
+    "country": "Spanien",
+    "timezone": "Europe/Madrid",
+    "layouts": {
+      "moto": {
+        "lengthKm": 4.657,
+        "turns": 14,
+        "geojson": null
+      }
+    }
+  },
+  "assen": {
+    "name": "TT Circuit Assen",
+    "place": "Assen",
+    "country": "Niederlande",
+    "timezone": "Europe/Amsterdam",
+    "layouts": {
+      "moto": {
+        "lengthKm": 4.542,
+        "turns": 18,
+        "geojson": null
+      }
+    }
+  },
+  "sachsenring": {
+    "name": "Sachsenring",
+    "place": "Hohenstein-Ernstthal",
+    "country": "Deutschland",
+    "timezone": "Europe/Berlin",
+    "layouts": {
+      "moto": {
+        "lengthKm": 3.671,
+        "turns": 13,
+        "geojson": null
+      }
+    }
+  },
+  "brno": {
+    "name": "Automotodrom Brno",
+    "place": "Brno",
+    "country": "Tschechien",
+    "timezone": "Europe/Prague",
+    "layouts": {
+      "moto": {
+        "lengthKm": 5.403,
+        "turns": 14,
+        "geojson": null
+      }
+    }
+  },
+  "misano": {
+    "name": "Misano World Circuit",
+    "place": "Misano Adriatico",
+    "country": "Italien",
+    "timezone": "Europe/Rome",
+    "layouts": {
+      "moto": {
+        "lengthKm": 4.226,
+        "turns": 16,
+        "geojson": null
+      }
+    }
+  },
+  "aragon": {
+    "name": "MotorLand Aragón",
+    "place": "Alcañiz",
+    "country": "Spanien",
+    "timezone": "Europe/Madrid",
+    "layouts": {
+      "moto": {
+        "lengthKm": 5.077,
+        "turns": 17,
+        "geojson": null
+      }
+    }
+  },
+  "motegi": {
+    "name": "Mobility Resort Motegi",
+    "place": "Motegi",
+    "country": "Japan",
+    "timezone": "Asia/Tokyo",
+    "layouts": {
+      "moto": {
+        "lengthKm": 4.801,
+        "turns": 14,
+        "geojson": null
+      }
+    }
+  },
+  "sepang": {
+    "name": "Sepang International Circuit",
+    "place": "Sepang",
+    "country": "Malaysia",
+    "timezone": "Asia/Kuala_Lumpur",
+    "layouts": {
+      "moto": {
+        "lengthKm": 5.543,
+        "turns": 15,
+        "geojson": null
+      }
+    }
+  },
+  "mandalika": {
+    "name": "Mandalika International Circuit",
+    "place": "Lombok",
+    "country": "Indonesien",
+    "timezone": "Asia/Makassar",
+    "layouts": {
+      "moto": {
+        "lengthKm": 4.31,
+        "turns": 17,
+        "geojson": null
+      }
+    }
+  },
+  "adelaide": {
+    "name": "Adelaide Street Circuit",
+    "place": "Adelaide",
+    "country": "Australien",
+    "timezone": "Australia/Adelaide",
+    "layouts": {
+      "moto": {
+        "lengthKm": null,
+        "turns": null,
+        "geojson": null
+      }
+    }
+  },
+  "valencia": {
+    "name": "Circuit Ricardo Tormo",
+    "place": "Cheste",
+    "country": "Spanien",
+    "timezone": "Europe/Madrid",
+    "layouts": {
+      "moto": {
+        "lengthKm": 4.005,
+        "turns": 14,
+        "geojson": null
+      }
+    }
+  },
+  "imola": {
+    "name": "Autodromo Enzo e Dino Ferrari",
+    "place": "Imola",
+    "country": "Italien",
+    "timezone": "Europe/Rome",
+    "layouts": {
+      "gp": {
+        "lengthKm": 4.909,
+        "turns": 19,
+        "geojson": null
+      }
+    }
+  },
+  "la-sarthe": {
+    "name": "Circuit de la Sarthe",
+    "place": "Le Mans",
+    "country": "Frankreich",
+    "timezone": "Europe/Paris",
+    "layouts": {
+      "gp": {
+        "lengthKm": 13.626,
+        "turns": 38,
+        "geojson": null
+      }
+    }
+  },
+  "fuji": {
+    "name": "Fuji Speedway",
+    "place": "Oyama",
+    "country": "Japan",
+    "timezone": "Asia/Tokyo",
+    "layouts": {
+      "gp": {
+        "lengthKm": 4.563,
+        "turns": 16,
+        "geojson": null
+      }
+    }
+  }
+}

@@ -1,0 +1,136 @@
+[
+  {
+    "id": "wec-2027-01-lusail",
+    "round": 1,
+    "name": "Qatar 1812 km",
+    "circuit": "lusail",
+    "layout": "gp",
+    "start": "2027-03-25",
+    "end": "2027-03-27",
+    "format": "endurance",
+    "status": "scheduled",
+    "notes": [
+      "Prolog am 21.–22. März"
+    ],
+    "sessions": [],
+    "pointsMultiplier": 1
+  },
+  {
+    "id": "wec-2027-02-imola",
+    "round": 2,
+    "name": "6 Stunden von Imola",
+    "circuit": "imola",
+    "layout": "gp",
+    "start": "2027-04-09",
+    "end": "2027-04-11",
+    "format": "endurance",
+    "status": "scheduled",
+    "notes": [],
+    "sessions": [],
+    "pointsMultiplier": 1
+  },
+  {
+    "id": "wec-2027-03-silverstone",
+    "round": 3,
+    "name": "6 Stunden von Silverstone",
+    "circuit": "silverstone",
+    "layout": "gp",
+    "start": "2027-04-23",
+    "end": "2027-04-25",
+    "format": "endurance",
+    "status": "scheduled",
+    "notes": [
+      "Rückkehr seit 2019"
+    ],
+    "sessions": [],
+    "pointsMultiplier": 1
+  },
+  {
+    "id": "wec-2027-04-stavelot",
+    "round": 4,
+    "name": "6 Stunden von Spa",
+    "circuit": "spa",
+    "layout": "gp",
+    "start": "2027-05-13",
+    "end": "2027-05-15",
+    "format": "endurance",
+    "status": "scheduled",
+    "notes": [],
+    "sessions": [],
+    "pointsMultiplier": 1
+  },
+  {
+    "id": "wec-2027-05-le-mans",
+    "round": 5,
+    "name": "24 Stunden von Le Mans",
+    "circuit": "la-sarthe",
+    "layout": "gp",
+    "start": "2027-06-09",
+    "end": "2027-06-13",
+    "format": "endurance",
+    "status": "scheduled",
+    "notes": [
+      "Rennen 12.–13. Juni"
+    ],
+    "sessions": [],
+    "pointsMultiplier": 2
+  },
+  {
+    "id": "wec-2027-06-sao-paulo",
+    "round": 6,
+    "name": "6 Stunden von São Paulo",
+    "circuit": "interlagos",
+    "layout": "gp",
+    "start": "2027-07-09",
+    "end": "2027-07-11",
+    "format": "endurance",
+    "status": "scheduled",
+    "notes": [],
+    "sessions": [],
+    "pointsMultiplier": 1
+  },
+  {
+    "id": "wec-2027-07-austin",
+    "round": 7,
+    "name": "Lone Star Le Mans",
+    "circuit": "cota",
+    "layout": "gp",
+    "start": "2027-09-10",
+    "end": "2027-09-12",
+    "format": "endurance",
+    "status": "scheduled",
+    "notes": [],
+    "sessions": [],
+    "pointsMultiplier": 1
+  },
+  {
+    "id": "wec-2027-08-oyama",
+    "round": 8,
+    "name": "6 Stunden von Fuji",
+    "circuit": "fuji",
+    "layout": "gp",
+    "start": "2027-09-24",
+    "end": "2027-09-26",
+    "format": "endurance",
+    "status": "scheduled",
+    "notes": [],
+    "sessions": [],
+    "pointsMultiplier": 1
+  },
+  {
+    "id": "wec-2027-09-sakhir",
+    "round": 9,
+    "name": "8 Stunden von Bahrain",
+    "circuit": "bahrain",
+    "layout": "gp",
+    "start": "2027-11-04",
+    "end": "2027-11-06",
+    "format": "endurance",
+    "status": "scheduled",
+    "notes": [
+      "__ME__"
+    ],
+    "sessions": [],
+    "pointsMultiplier": 1
+  }
+]
