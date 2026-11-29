@@ -1,18 +1,28 @@
 # Streckenlayouts
 
-Die Umrisse stehen als SVG-Pfade in `data/layouts.json` und werden mit
-`npm run build:layouts` aus dem Repo [bacinger/f1-circuits](https://github.com/bacinger/f1-circuits)
-erzeugt (MIT-Lizenz, siehe `LICENSE-f1-circuits.md` in diesem Ordner).
+Die Umrisse stehen als SVG-Pfade in `data/layouts.json` und werden mit `npm run build:layouts`
+aus zwei Quellen erzeugt:
+
+| Quelle | Lizenz | Ablage (wird nicht hochgeladen) |
+|---|---|---|
+| [bacinger/f1-circuits](https://github.com/bacinger/f1-circuits) | MIT, siehe `LICENSE-f1-circuits.md` | `quellen/f1-circuits/` |
+| [OpenStreetMap](https://www.openstreetmap.org/copyright) über Overpass Turbo | ODbL, Namensnennung „© OpenStreetMap-Mitwirkende“ | `quellen/osm/*.json` |
+
+f1-circuits hat Vorrang. OpenStreetMap füllt die Strecken, die dort fehlen.
 
 ## Neu erzeugen
 
-1. Repo als ZIP laden und nach `quellen/f1-circuits/` entpacken (der Ordner wird nicht mit hochgeladen).
-2. `npm run build:layouts`
+1. f1-circuits als ZIP laden und nach `quellen/f1-circuits/` entpacken.
+2. `npm run build:layouts -- --query` ausgeben lassen, die Abfrage auf overpass-turbo.eu ausführen,
+   Export → „raw OSM data“, als JSON in `quellen/osm/` speichern.
+3. `npm run build:layouts`
 
 ## Strecke ergänzen
 
-Neue Zuordnung in `SOURCE_IDS` in `scripts/build-layouts.mjs` eintragen
-(unsere ID aus `circuits.json` → ID aus f1-circuits) und das Skript neu laufen lassen.
+- **f1-circuits:** Zuordnung in `SOURCE_IDS` in `scripts/build-layouts.mjs` eintragen.
+- **OpenStreetMap:** Mittelpunkt in `OSM_CENTERS` eintragen, Schritt 2 und 3 wiederholen.
+  Das Skript setzt die Runde aus den Einzelstücken zusammen und nimmt die, deren Länge zur
+  `lengthKm` in `circuits.json` passt (max. 8 % Abweichung, sonst wird sie übersprungen).
+  Boxengassen, Kartbahnen und Motocross-Strecken werden ignoriert (`scripts/lib-osm.mjs`).
 
-Strecken, die f1-circuits nicht hat (v. a. reine Motorrad-Strecken), brauchen eine andere Quelle.
 Keine offiziellen Grafiken der Serien verwenden, die sind geschützt.

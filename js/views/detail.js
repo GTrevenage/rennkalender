@@ -1,8 +1,13 @@
-import { html } from '../lib/dom.js';
+import { html, raw } from '../lib/dom.js';
 import { formatLong, formatSession } from '../lib/dates.js';
 import { tag } from './calendar.js';
 
 const FORMAT = { sprint: 'Sprint-Wochenende', standard: 'Klassisches Wochenende', endurance: 'Langstreckenrennen' };
+
+const SOURCES = {
+  'f1-circuits': raw('Daten: <a href="https://github.com/bacinger/f1-circuits">f1-circuits</a> (MIT-Lizenz).'),
+  osm: raw('Daten: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-Mitwirkende</a> (ODbL).'),
+};
 
 export function trackFigure(ev) {
   const s = ev.shape;
@@ -11,9 +16,9 @@ export function trackFigure(ev) {
     <svg viewBox="${s.viewBox}" role="img" aria-label="Streckenlayout ${ev.circuitInfo.name}">
       <path class="track-edge" d="${s.d}"/>
       <path class="track-line" d="${s.d}"/>
-      <g transform="translate(${s.start.x} ${s.start.y}) rotate(${s.start.angle})"><rect class="start" x="-2" y="-9" width="4" height="18"/></g>
+      ${s.start ? html`<g transform="translate(${s.start.x} ${s.start.y}) rotate(${s.start.angle})"><rect class="start" x="-2" y="-9" width="4" height="18"/></g>` : ''}
     </svg>
-    <figcaption>${s.borrowed ? 'Layout der Autostrecke, die Motorradvariante kann abweichen. ' : ''}Markierung: Start/Ziel (ungefähr). Daten: <a href="https://github.com/bacinger/f1-circuits">f1-circuits</a> (MIT-Lizenz).</figcaption>
+    <figcaption>${s.borrowed ? (s.config === 'gp' ? 'Layout der Autostrecke, die Motorradvariante kann abweichen. ' : 'Layout der Motorradstrecke, die Autovariante kann abweichen. ') : ''}${s.start ? 'Markierung: Start/Ziel (ungefähr). ' : ''}${SOURCES[s.source] ?? ''}</figcaption>
   </figure>`;
 }
 

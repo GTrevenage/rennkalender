@@ -14,7 +14,7 @@ Voraussetzung: [Node.js](https://nodejs.org) ab Version 20.
 npm run dev        # Seite lokal starten → http://localhost:5173
 npm run check      # Daten prüfen + Tests laufen lassen
 npm run fetch:f1   # F1-Sessionzeiten und Ergebnisse von der Jolpica-API holen
-npm run build:layouts  # Streckenumrisse aus quellen/f1-circuits erzeugen
+npm run build:layouts  # Streckenumrisse aus quellen/ (f1-circuits + OpenStreetMap) erzeugen
 ```
 
 Die Seite einfach per Doppelklick als Datei zu öffnen klappt nicht, weil der Browser
@@ -52,8 +52,8 @@ vorlagen/workflows/    GitHub-Actions-Vorlagen (vor dem ersten Push nach .github
 
 ## Offene Punkte
 
-- [x] Streckenlayouts für 29 Strecken (`npm run build:layouts`, siehe `data/layouts/README.md`)
-- [ ] Layouts für die übrigen 15 Strecken (v. a. MotoGP und WEC) aus einer zweiten Quelle
+- [x] Streckenlayouts für 42 von 44 Strecken (`npm run build:layouts`, siehe `data/layouts/README.md`)
+- [ ] Layouts für Adelaide (neuer Stadtkurs) und Le Mans (Circuit de la Sarthe)
 - [ ] Streckendaten prüfen; fehlend: Goiânia, Buenos Aires, Adelaide (`npm run validate` listet alles)
 - [ ] Fahrer in `teams.json` eintragen, sobald die Aufstellungen 2027 fix sind
 - [ ] WEC: Punkteregeln prüfen (Multiplikatoren, Herstellerwertung) und LMGT3-Klasse ergänzen
