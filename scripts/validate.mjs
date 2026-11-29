@@ -30,6 +30,10 @@ for (const year of seasons.seasons) {
     const teams = await load(`${year}/${s}/teams.json`);
     const results = await load(`${year}/${s}/results.json`);
     const teamIds = new Set(teams.map((t) => t.id));
+    const classes = series[s].classes;
+    for (const t of teams) {
+      if (classes && !classes[t.class]) errors.push(`${year}/${s}/teams.json: Team ${t.id} hat keine gültige Klasse (${Object.keys(classes).join(', ')})`);
+    }
     const evIds = new Set();
     cal.forEach((ev, i) => {
       const where = `${year}/${s} #${i + 1} (${ev.id})`;
@@ -42,6 +46,7 @@ for (const year of seasons.seasons) {
       const c = circuits[ev.circuit];
       if (!c) errors.push(`${where}: unbekannte Strecke ${ev.circuit}`);
       else if (!c.layouts?.[ev.layout]) errors.push(`${where}: Layout ${ev.layout} fehlt bei ${ev.circuit}`);
+      if (ev.pointsScale && !series[s].scoring[ev.pointsScale]) errors.push(`${where}: Punkttabelle "${ev.pointsScale}" fehlt in series.json`);
       for (const ss of ev.sessions ?? []) {
         if (Number.isNaN(Date.parse(ss.start)) || !/(Z|[+-]\d{2}:\d{2})$/.test(ss.start)) errors.push(`${where}: Session "${ss.name}" braucht ISO-Zeit mit Zeitzone`);
       }
@@ -50,7 +55,11 @@ for (const year of seasons.seasons) {
       if (!evIds.has(evId)) errors.push(`${year}/${s}/results.json: unbekanntes Rennen ${evId}`);
       for (const [session, entries] of Object.entries(res)) {
         if (!series[s].scoring[session]) errors.push(`${evId}: kein Punkteschema für "${session}"`);
-        for (const e of entries) if (e.team && !teamIds.has(e.team)) errors.push(`${evId}/${session}: unbekanntes Team ${e.team}`);
+        for (const e of entries) {
+          if (e.team && !teamIds.has(e.team)) errors.push(`${evId}/${session}: unbekanntes Team ${e.team}`);
+          if (e.class && classes && !classes[e.class]) errors.push(`${evId}/${session}: unbekannte Klasse ${e.class}`);
+          if (!Number.isInteger(e.pos) || e.pos < 1) errors.push(`${evId}/${session}: ungültige Position ${e.pos}`);
+        }
       }
     }
   }

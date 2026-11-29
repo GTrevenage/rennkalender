@@ -13,7 +13,7 @@
       "Prolog am 21.–22. März"
     ],
     "sessions": [],
-    "pointsMultiplier": 1
+    "pointsScale": "race8h"
   },
   {
     "id": "wec-2027-02-imola",
@@ -26,8 +26,7 @@
     "format": "endurance",
     "status": "scheduled",
     "notes": [],
-    "sessions": [],
-    "pointsMultiplier": 1
+    "sessions": []
   },
   {
     "id": "wec-2027-03-silverstone",
@@ -42,8 +41,7 @@
     "notes": [
       "Rückkehr seit 2019"
     ],
-    "sessions": [],
-    "pointsMultiplier": 1
+    "sessions": []
   },
   {
     "id": "wec-2027-04-stavelot",
@@ -56,8 +54,7 @@
     "format": "endurance",
     "status": "scheduled",
     "notes": [],
-    "sessions": [],
-    "pointsMultiplier": 1
+    "sessions": []
   },
   {
     "id": "wec-2027-05-le-mans",
@@ -73,7 +70,7 @@
       "Rennen 12.–13. Juni"
     ],
     "sessions": [],
-    "pointsMultiplier": 2
+    "pointsScale": "race24h"
   },
   {
     "id": "wec-2027-06-sao-paulo",
@@ -86,8 +83,7 @@
     "format": "endurance",
     "status": "scheduled",
     "notes": [],
-    "sessions": [],
-    "pointsMultiplier": 1
+    "sessions": []
   },
   {
     "id": "wec-2027-07-austin",
@@ -100,8 +96,7 @@
     "format": "endurance",
     "status": "scheduled",
     "notes": [],
-    "sessions": [],
-    "pointsMultiplier": 1
+    "sessions": []
   },
   {
     "id": "wec-2027-08-oyama",
@@ -114,8 +109,7 @@
     "format": "endurance",
     "status": "scheduled",
     "notes": [],
-    "sessions": [],
-    "pointsMultiplier": 1
+    "sessions": []
   },
   {
     "id": "wec-2027-09-sakhir",
@@ -131,6 +125,6 @@
       "__ME__"
     ],
     "sessions": [],
-    "pointsMultiplier": 1
+    "pointsScale": "race8h"
   }
 ]

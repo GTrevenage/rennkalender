@@ -3,32 +3,140 @@
     "name": "Formel 1",
     "short": "F1",
     "color": "#e10600",
-    "standings": ["drivers", "teams"],
+    "standings": [
+      "drivers",
+      "teams"
+    ],
     "source": "jolpica",
     "scoring": {
-      "race": [25, 18, 15, 12, 10, 8, 6, 4, 2, 1],
-      "sprint": [8, 7, 6, 5, 4, 3, 2, 1]
+      "race": [
+        25,
+        18,
+        15,
+        12,
+        10,
+        8,
+        6,
+        4,
+        2,
+        1
+      ],
+      "sprint": [
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ]
     }
   },
   "motogp": {
     "name": "MotoGP",
     "short": "MotoGP",
     "color": "#f08c00",
-    "standings": ["drivers", "teams"],
+    "standings": [
+      "drivers",
+      "teams"
+    ],
     "source": "manual",
     "scoring": {
-      "race": [25, 20, 16, 13, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1],
-      "sprint": [12, 9, 7, 6, 5, 4, 3, 2, 1]
+      "race": [
+        25,
+        20,
+        16,
+        13,
+        11,
+        10,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "sprint": [
+        12,
+        9,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ]
     }
   },
   "wec": {
     "name": "WEC",
     "short": "WEC",
     "color": "#1f6feb",
-    "standings": ["teams"],
     "source": "manual",
     "scoring": {
-      "race": [25, 18, 15, 12, 10, 8, 6, 4, 2, 1]
+      "race": [
+        25,
+        18,
+        15,
+        12,
+        10,
+        8,
+        6,
+        4,
+        2,
+        1
+      ],
+      "race8h": [
+        38,
+        27,
+        23,
+        18,
+        15,
+        12,
+        9,
+        6,
+        3,
+        2
+      ],
+      "race24h": [
+        50,
+        36,
+        30,
+        24,
+        20,
+        16,
+        12,
+        8,
+        4,
+        2
+      ],
+      "hyperpole": [
+        1
+      ]
+    },
+    "classes": {
+      "hypercar": {
+        "name": "Hypercar",
+        "standings": [
+          "teams",
+          "drivers"
+        ],
+        "teamLabel": "Hersteller",
+        "manufacturerCars": 2
+      },
+      "lmgt3": {
+        "name": "LMGT3",
+        "standings": [
+          "teams",
+          "drivers"
+        ],
+        "teamLabel": "Teams"
+      }
     }
   }
 }

@@ -22,6 +22,20 @@ export function trackFigure(ev) {
   </figure>`;
 }
 
+// Ergebnis des Hauptrennens; bei Serien mit Klassen (WEC) eine Tabelle pro Klasse
+function resultTables(model, ev, race) {
+  const teams = model.perSeries[ev.series].teams;
+  const name = Object.fromEntries(teams.map((t) => [t.id, t.name]));
+  const teamClass = Object.fromEntries(teams.map((t) => [t.id, t.class]));
+  const classes = model.series[ev.series].classes;
+  const groups = classes
+    ? Object.entries(classes).map(([k, c]) => [c.name, race.filter((r) => (r.class ?? teamClass[r.team]) === k)]).filter(([, l]) => l.length)
+    : [[null, race]];
+  return groups.map(([title, list]) => html`${title ? html`<h4>${title}</h4>` : ''}
+    <table><thead><tr><th class="n">Pos.</th>${classes ? html`<th>Auto</th>` : ''}<th>Fahrer</th><th>Team</th></tr></thead>
+    <tbody>${[...list].sort((a, b) => a.pos - b.pos).map((r) => html`<tr><td class="n">${r.classified === false ? 'DNF' : r.pos}</td>${classes ? html`<td>${r.car ?? ''}</td>` : ''}<td>${(r.drivers ?? [r.driver]).filter(Boolean).join(' / ')}</td><td>${name[r.team] ?? r.team}</td></tr>`)}</tbody></table>`);
+}
+
 export function detailView(model, id) {
   const ev = model.byId[id];
   if (!ev) return html`<p>Rennen nicht gefunden. <a href="#/kalender">Zurück zum Kalender</a></p>`;
@@ -41,7 +55,8 @@ export function detailView(model, id) {
       <dt>Streckenlänge</dt><dd>${l.lengthKm ? l.lengthKm.toLocaleString('de-DE', { minimumFractionDigits: 3 }) + ' km' : 'folgt'}</dd>
       <dt>Kurven</dt><dd>${l.turns ?? 'folgt'}</dd>
       <dt>Ortszeit</dt><dd>${c.timezone}</dd>
-      ${ev.notes.length ? html`<dt>Hinweise</dt><dd>${ev.notes.join(' · ')}</dd>` : ''}
+      ${ev.pointsScale ? html`<dt>Punkte</dt><dd>${ev.pointsScale === 'race24h' ? 'Le-Mans-Punkte (50 für den Sieg)' : 'Langstrecken-Punkte (38 für den Sieg)'}</dd>` : ''}
+      ${[...ev.notes, c.note].filter(Boolean).length ? html`<dt>Hinweise</dt><dd>${[...ev.notes, c.note].filter(Boolean).join(' · ')}</dd>` : ''}
       ${ev.sameWeekend.length ? html`<dt>Gleiches Wochenende</dt><dd>${ev.sameWeekend.map((o) => html`<a href="#/rennen/${o}">${model.series[model.byId[o].series].short}: ${model.byId[o].name}</a><br>`)}</dd>` : ''}
     </dl>
     <h3>Zeitplan</h3>
@@ -49,8 +64,6 @@ export function detailView(model, id) {
       ? html`<table><thead><tr><th>Session</th><th>Deine Zeit (${userTz})</th><th>Ortszeit</th></tr></thead><tbody>${ev.sessions.map((s) => html`<tr><td>${s.name}</td><td>${formatSession(s.start, userTz)}</td><td>${formatSession(s.start, c.timezone)}</td></tr>`)}</tbody></table>`
       : html`<p class="mute">Session-Zeiten noch nicht eingetragen.</p>`}
     <h3>Ergebnis</h3>
-    ${res?.race
-      ? html`<table><thead><tr><th class="n">Pos.</th><th>Fahrer</th><th>Team</th></tr></thead><tbody>${res.race.map((r) => html`<tr><td class="n">${r.classified === false ? 'DNF' : r.pos}</td><td>${r.driver ?? ''}</td><td>${r.team}</td></tr>`)}</tbody></table>`
-      : html`<p class="mute">Noch kein Ergebnis.</p>`}
+    ${res?.race ? resultTables(model, ev, res.race) : html`<p class="mute">Noch kein Ergebnis.</p>`}
   </article>`;
 }

@@ -1,12 +1,165 @@
 [
-  { "id": "ferrari", "name": "Ferrari", "class": "Hypercar", "rules": "LMH", "drivers": [] },
-  { "id": "toyota", "name": "Toyota", "class": "Hypercar", "rules": "LMH", "drivers": [] },
-  { "id": "cadillac", "name": "Cadillac", "class": "Hypercar", "rules": "LMDh", "drivers": [] },
-  { "id": "bmw", "name": "BMW", "class": "Hypercar", "rules": "LMDh", "drivers": [] },
-  { "id": "alpine", "name": "Alpine", "class": "Hypercar", "rules": "LMDh", "drivers": [] },
-  { "id": "peugeot", "name": "Peugeot", "class": "Hypercar", "rules": "LMH", "drivers": [] },
-  { "id": "aston-martin", "name": "Aston Martin", "class": "Hypercar", "rules": "LMH", "drivers": [] },
-  { "id": "genesis", "name": "Genesis", "class": "Hypercar", "rules": "LMDh", "drivers": [] },
-  { "id": "ford", "name": "Ford", "class": "Hypercar", "rules": "LMDh", "debut": 2027, "drivers": [] },
-  { "id": "mclaren", "name": "McLaren", "class": "Hypercar", "rules": "LMDh", "debut": 2027, "drivers": [] }
+  {
+    "id": "ferrari",
+    "name": "Ferrari",
+    "class": "hypercar",
+    "rules": "LMH",
+    "drivers": [],
+    "cars": []
+  },
+  {
+    "id": "toyota",
+    "name": "Toyota",
+    "class": "hypercar",
+    "rules": "LMH",
+    "drivers": [],
+    "cars": []
+  },
+  {
+    "id": "cadillac",
+    "name": "Cadillac",
+    "class": "hypercar",
+    "rules": "LMDh",
+    "drivers": [],
+    "cars": []
+  },
+  {
+    "id": "bmw",
+    "name": "BMW",
+    "class": "hypercar",
+    "rules": "LMDh",
+    "drivers": [],
+    "cars": []
+  },
+  {
+    "id": "alpine",
+    "name": "Alpine",
+    "class": "hypercar",
+    "rules": "LMDh",
+    "drivers": [],
+    "cars": []
+  },
+  {
+    "id": "peugeot",
+    "name": "Peugeot",
+    "class": "hypercar",
+    "rules": "LMH",
+    "drivers": [],
+    "cars": []
+  },
+  {
+    "id": "aston-martin",
+    "name": "Aston Martin",
+    "class": "hypercar",
+    "rules": "LMH",
+    "drivers": [],
+    "cars": []
+  },
+  {
+    "id": "genesis",
+    "name": "Genesis",
+    "class": "hypercar",
+    "rules": "LMDh",
+    "drivers": [],
+    "cars": []
+  },
+  {
+    "id": "ford",
+    "name": "Ford",
+    "class": "hypercar",
+    "rules": "LMDh",
+    "debut": 2027,
+    "drivers": [],
+    "cars": []
+  },
+  {
+    "id": "mclaren",
+    "name": "McLaren",
+    "class": "hypercar",
+    "rules": "LMDh",
+    "debut": 2027,
+    "drivers": [],
+    "cars": []
+  },
+  {
+    "id": "aston-martin-gt3",
+    "name": "Aston Martin",
+    "class": "lmgt3",
+    "manufacturer": "Aston Martin",
+    "cars": [],
+    "drivers": [],
+    "placeholder": true
+  },
+  {
+    "id": "bmw-gt3",
+    "name": "BMW",
+    "class": "lmgt3",
+    "manufacturer": "BMW",
+    "cars": [],
+    "drivers": [],
+    "placeholder": true
+  },
+  {
+    "id": "corvette-gt3",
+    "name": "Corvette",
+    "class": "lmgt3",
+    "manufacturer": "Corvette",
+    "cars": [],
+    "drivers": [],
+    "placeholder": true
+  },
+  {
+    "id": "ferrari-gt3",
+    "name": "Ferrari",
+    "class": "lmgt3",
+    "manufacturer": "Ferrari",
+    "cars": [],
+    "drivers": [],
+    "placeholder": true
+  },
+  {
+    "id": "ford-gt3",
+    "name": "Ford",
+    "class": "lmgt3",
+    "manufacturer": "Ford",
+    "cars": [],
+    "drivers": [],
+    "placeholder": true
+  },
+  {
+    "id": "lexus-gt3",
+    "name": "Lexus",
+    "class": "lmgt3",
+    "manufacturer": "Lexus",
+    "cars": [],
+    "drivers": [],
+    "placeholder": true
+  },
+  {
+    "id": "mclaren-gt3",
+    "name": "McLaren",
+    "class": "lmgt3",
+    "manufacturer": "McLaren",
+    "cars": [],
+    "drivers": [],
+    "placeholder": true
+  },
+  {
+    "id": "mercedes-gt3",
+    "name": "Mercedes-AMG",
+    "class": "lmgt3",
+    "manufacturer": "Mercedes-AMG",
+    "cars": [],
+    "drivers": [],
+    "placeholder": true
+  },
+  {
+    "id": "porsche-gt3",
+    "name": "Porsche",
+    "class": "lmgt3",
+    "manufacturer": "Porsche",
+    "cars": [],
+    "drivers": [],
+    "placeholder": true
+  }
 ]

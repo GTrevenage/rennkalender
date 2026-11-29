@@ -1,5 +1,5 @@
 // Einstiegspunkt: Daten laden, Zustand halten, Hash-Router.
-// Routen: #/kalender  #/rennen/<id>  #/teams  #/wertung/<serie>
+// Routen: #/kalender  #/rennen/<id>  #/teams  #/wertung/<serie>[/<klasse>]
 import { loadSeason } from './lib/data.js';
 import { render, html } from './lib/dom.js';
 import { daysUntil, formatRange } from './lib/dates.js';
@@ -32,12 +32,12 @@ function renderNext() {
 }
 
 function route() {
-  const [, page = 'kalender', arg] = location.hash.split('/');
+  const [, page = 'kalender', arg, arg2] = location.hash.split('/');
   document.querySelectorAll('.tabs a').forEach((a) => a.setAttribute('aria-current', a.dataset.page === page || (page === 'rennen' && a.dataset.page === 'kalender') ? 'page' : 'false'));
   const view = $('view');
   if (page === 'rennen') render(view, detailView(model, arg));
   else if (page === 'teams') render(view, teamsView(model, state));
-  else if (page === 'wertung') render(view, standingsView(model, model.perSeries[arg] ? arg : state.active[0]));
+  else if (page === 'wertung') render(view, standingsView(model, model.perSeries[arg] ? arg : state.active[0], arg2));
   else render(view, calendarView(model, state));
   if (page === 'rennen') window.scrollTo(0, 0);
 }

@@ -54,9 +54,10 @@ vorlagen/workflows/    GitHub-Actions-Vorlagen (vor dem ersten Push nach .github
 
 - [x] Streckenlayouts für 42 von 44 Strecken (`npm run build:layouts`, siehe `data/layouts/README.md`)
 - [ ] Layouts für Adelaide (neuer Stadtkurs) und Le Mans (Circuit de la Sarthe)
-- [ ] Streckendaten prüfen; fehlend: Goiânia, Buenos Aires, Adelaide (`npm run validate` listet alles)
+- [x] Streckendaten vollständig (Länge und Kurven für alle 44 Strecken)
 - [ ] Fahrer in `teams.json` eintragen, sobald die Aufstellungen 2027 fix sind
-- [ ] WEC: Punkteregeln prüfen (Multiplikatoren, Herstellerwertung) und LMGT3-Klasse ergänzen
+- [x] WEC: Punkteregeln (6 h / 8–10 h / Le Mans, Hyperpole, beste 2 Autos je Hersteller) und Klassen Hypercar + LMGT3
+- [ ] WEC: LMGT3-Teams und Fahrercrews eintragen, sobald die Nennliste 2027 erscheint
 - [ ] MotoGP: Session-Zeiten pflegen
 - [ ] Design
 

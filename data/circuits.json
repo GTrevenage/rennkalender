@@ -186,8 +186,8 @@
     "timezone": "Europe/Madrid",
     "layouts": {
       "gp": {
-        "lengthKm": 5.47,
-        "turns": null
+        "lengthKm": 5.416,
+        "turns": 22
       }
     }
   },
@@ -326,8 +326,8 @@
     "timezone": "America/Sao_Paulo",
     "layouts": {
       "moto": {
-        "lengthKm": null,
-        "turns": null
+        "lengthKm": 3.835,
+        "turns": 14
       }
     }
   },
@@ -338,10 +338,11 @@
     "timezone": "America/Argentina/Buenos_Aires",
     "layouts": {
       "moto": {
-        "lengthKm": null,
-        "turns": null
+        "lengthKm": 4.3,
+        "turns": 14
       }
-    }
+    },
+    "note": "Strecke wird für MotoGP 2027 umgebaut; Layout entspricht der alten Variante."
   },
   "jerez": {
     "name": "Circuito de Jerez",
@@ -494,8 +495,8 @@
     "timezone": "Australia/Adelaide",
     "layouts": {
       "moto": {
-        "lengthKm": null,
-        "turns": null
+        "lengthKm": 4.13,
+        "turns": 15
       }
     }
   },

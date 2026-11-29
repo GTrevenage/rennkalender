@@ -32,7 +32,7 @@ data/
   "status": "scheduled",           // scheduled | tentative | cancelled
   "notes": ["Rennen 12.–13. Juni"],
   "sessions": [ { "name": "Rennen", "start": "2027-06-12T14:00:00Z" } ],
-  "pointsMultiplier": 2            // nur WEC, gilt fürs Hauptrennen
+  "pointsScale": "race24h"         // nur WEC: Punkttabelle fürs Hauptrennen (race, race8h, race24h)
 }
 ```
 
@@ -54,8 +54,27 @@ Zeit des Besuchers und in Ortszeit an.
 - `points` ist optional. Ohne `points` gilt das Punkteschema aus `series.json`.
 - `classified: false` = Ausfall, gibt 0 Punkte.
 - `team` muss eine ID aus `teams.json` sein, sonst meldet `npm run validate` einen Fehler.
-- WEC: Pro Hersteller das bestplatzierte Auto eintragen (vereinfachte Herstellerwertung).
-  Fahrer kannst du als „Fahrer A / Fahrer B / Fahrer C“ eintragen.
+
+## WEC
+
+Die WEC hat zwei Klassen (`hypercar`, `lmgt3`), die getrennt gewertet werden. Positionen sind
+**Klassenpositionen**. Jedes Auto bekommt einen eigenen Eintrag, die Crew als `drivers`-Liste:
+
+```jsonc
+"wec-2027-05-le-mans": {
+  "hyperpole": [ { "pos": 1, "car": "#8", "team": "toyota", "drivers": ["A", "B", "C"] },
+                 { "pos": 1, "car": "#92", "team": "manthey", "drivers": ["D", "E", "F"] } ],
+  "race": [ { "pos": 1, "car": "#8", "team": "toyota", "drivers": ["A", "B", "C"] },
+            { "pos": 2, "car": "#7", "team": "toyota", "drivers": ["G", "H", "I"] } ]
+}
+```
+
+- Punkte: 6-Stunden-Rennen 25–1, 8/10 Stunden und 1812 km 38–2, Le Mans 50–2 (über `pointsScale`
+  im Kalender), dazu 1 Punkt für die Hyperpole jeder Klasse.
+- Herstellerwertung Hypercar: Pro Rennen zählen die 2 bestplatzierten Autos jedes Herstellers
+  (`manufacturerCars` in `series.json`).
+- LMGT3: Teams und Fahrer werden gewertet. In `teams.json` stehen bis zur Nennliste 2027 die
+  Hersteller als Platzhalter (`"placeholder": true`); danach durch die echten Teams ersetzen.
 
 ## Nach jeder Änderung
 
