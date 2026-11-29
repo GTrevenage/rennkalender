@@ -4,6 +4,19 @@ import { tag } from './calendar.js';
 
 const FORMAT = { sprint: 'Sprint-Wochenende', standard: 'Klassisches Wochenende', endurance: 'Langstreckenrennen' };
 
+export function trackFigure(ev) {
+  const s = ev.shape;
+  if (!s) return html`<div class="layout empty-layout">Streckenlayout folgt</div>`;
+  return html`<figure class="layout">
+    <svg viewBox="${s.viewBox}" role="img" aria-label="Streckenlayout ${ev.circuitInfo.name}">
+      <path class="track-edge" d="${s.d}"/>
+      <path class="track-line" d="${s.d}"/>
+      <g transform="translate(${s.start.x} ${s.start.y}) rotate(${s.start.angle})"><rect class="start" x="-2" y="-9" width="4" height="18"/></g>
+    </svg>
+    <figcaption>${s.borrowed ? 'Layout der Autostrecke, die Motorradvariante kann abweichen. ' : ''}Markierung: Start/Ziel (ungefähr). Daten: <a href="https://github.com/bacinger/f1-circuits">f1-circuits</a> (MIT-Lizenz).</figcaption>
+  </figure>`;
+}
+
 export function detailView(model, id) {
   const ev = model.byId[id];
   if (!ev) return html`<p>Rennen nicht gefunden. <a href="#/kalender">Zurück zum Kalender</a></p>`;
@@ -16,7 +29,7 @@ export function detailView(model, id) {
     ${tag(model, ev.series)} <span class="mute">Runde ${ev.round}</span>
     <h2>${ev.name}</h2>
     <p class="mute">${c.name}<br>${c.place}, ${c.country}</p>
-    <div class="layout">${l.geojson ? html`<img src="data/layouts/${l.geojson}" alt="Streckenlayout ${c.name}">` : 'Streckenlayout folgt (data/layouts/)'}</div>
+    ${trackFigure(ev)}
     <dl>
       <dt>Wochenende</dt><dd>${formatLong(ev.start)} – ${formatLong(ev.end)}</dd>
       <dt>Format</dt><dd>${FORMAT[ev.format] ?? ev.format}</dd>

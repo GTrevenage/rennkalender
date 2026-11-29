@@ -1,13 +1,18 @@
 # Streckenlayouts
 
-Hier liegen die Layouts als SVG- oder GeoJSON-Dateien, eine pro Strecke und Konfiguration,
-z. B. `silverstone-gp.svg` oder `silverstone-moto.svg`.
+Die Umrisse stehen als SVG-Pfade in `data/layouts.json` und werden mit
+`npm run build:layouts` aus dem Repo [bacinger/f1-circuits](https://github.com/bacinger/f1-circuits)
+erzeugt (MIT-Lizenz, siehe `LICENSE-f1-circuits.md` in diesem Ordner).
 
-In `data/circuits.json` wird die Datei beim passenden Layout eingetragen:
+## Neu erzeugen
 
-```json
-"silverstone": { "layouts": { "gp": { "lengthKm": 5.891, "turns": 18, "geojson": "silverstone-gp.svg" } } }
-```
+1. Repo als ZIP laden und nach `quellen/f1-circuits/` entpacken (der Ordner wird nicht mit hochgeladen).
+2. `npm run build:layouts`
 
-Mögliche Quelle: das Open-Source-Repo „f1-circuits“ auf GitHub (GeoJSON, MIT-Lizenz; Lizenz vor
-Nutzung prüfen). Keine offiziellen Grafiken der Serien verwenden, die sind geschützt.
+## Strecke ergänzen
+
+Neue Zuordnung in `SOURCE_IDS` in `scripts/build-layouts.mjs` eintragen
+(unsere ID aus `circuits.json` → ID aus f1-circuits) und das Skript neu laufen lassen.
+
+Strecken, die f1-circuits nicht hat (v. a. reine Motorrad-Strecken), brauchen eine andere Quelle.
+Keine offiziellen Grafiken der Serien verwenden, die sind geschützt.

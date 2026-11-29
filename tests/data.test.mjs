@@ -16,7 +16,7 @@ async function realModel() {
       results: await load(`${seasons.current}/${s}/results.json`),
     };
   }
-  return buildModel({ year: seasons.current, series: await load('series.json'), circuits: await load('circuits.json'), perSeries });
+  return buildModel({ year: seasons.current, series: await load('series.json'), circuits: await load('circuits.json'), perSeries, layouts: await load('layouts.json') });
 }
 
 test('echte Daten lassen sich zu einem Modell verbinden', async () => {
@@ -38,4 +38,16 @@ test('ICS-Export: Enddatum exklusiv, Sonderzeichen escaped', async () => {
 
 test('fehlende Strecke wird klar gemeldet', () => {
   assert.throws(() => buildModel({ year: 2027, series: {}, circuits: {}, perSeries: { f1: { calendar: [{ id: 'x', circuit: 'nirgendwo' }] } } }), /nirgendwo/);
+});
+
+test('Layouts: Umriss im Rahmen, Motorrad-Variante als geliehen markiert', async () => {
+  const { toPath } = await import('../scripts/build-layouts.mjs');
+  const p = toPath([[0, 0], [0.01, 0], [0.01, 0.005], [0, 0]]);
+  const nums = p.d.match(/-?\d+(\.\d+)?/g).map(Number);
+  assert.ok(nums.every((n) => n >= 0 && n <= 400));
+  assert.ok(p.d.endsWith('Z'));
+  const m = await realModel();
+  assert.equal(m.byId['f1-2027-10-silverstone'].shape.borrowed, false);
+  assert.equal(m.byId['motogp-2027-13-silverstone'].shape.borrowed, true);
+  assert.equal(m.byId['wec-2027-05-le-mans'].shape, null);
 });

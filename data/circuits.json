@@ -7,8 +7,7 @@
     "layouts": {
       "gp": {
         "lengthKm": 5.412,
-        "turns": 15,
-        "geojson": null
+        "turns": 15
       }
     }
   },
@@ -20,8 +19,7 @@
     "layouts": {
       "gp": {
         "lengthKm": 6.174,
-        "turns": 27,
-        "geojson": null
+        "turns": 27
       }
     }
   },
@@ -33,8 +31,7 @@
     "layouts": {
       "gp": {
         "lengthKm": 5.278,
-        "turns": 14,
-        "geojson": null
+        "turns": 14
       }
     }
   },
@@ -46,8 +43,7 @@
     "layouts": {
       "gp": {
         "lengthKm": 5.807,
-        "turns": 18,
-        "geojson": null
+        "turns": 18
       }
     }
   },
@@ -59,8 +55,7 @@
     "layouts": {
       "gp": {
         "lengthKm": 5.451,
-        "turns": 16,
-        "geojson": null
+        "turns": 16
       }
     }
   },
@@ -72,8 +67,7 @@
     "layouts": {
       "gp": {
         "lengthKm": 5.412,
-        "turns": 19,
-        "geojson": null
+        "turns": 19
       }
     }
   },
@@ -85,8 +79,7 @@
     "layouts": {
       "gp": {
         "lengthKm": 4.361,
-        "turns": 14,
-        "geojson": null
+        "turns": 14
       }
     }
   },
@@ -98,8 +91,7 @@
     "layouts": {
       "gp": {
         "lengthKm": 3.337,
-        "turns": 19,
-        "geojson": null
+        "turns": 19
       }
     }
   },
@@ -111,13 +103,11 @@
     "layouts": {
       "gp": {
         "lengthKm": 4.653,
-        "turns": 15,
-        "geojson": null
+        "turns": 15
       },
       "moto": {
         "lengthKm": 4.592,
-        "turns": 15,
-        "geojson": null
+        "turns": 15
       }
     }
   },
@@ -129,13 +119,11 @@
     "layouts": {
       "gp": {
         "lengthKm": 5.891,
-        "turns": 18,
-        "geojson": null
+        "turns": 18
       },
       "moto": {
         "lengthKm": 5.9,
-        "turns": 18,
-        "geojson": null
+        "turns": 18
       }
     }
   },
@@ -147,13 +135,11 @@
     "layouts": {
       "gp": {
         "lengthKm": 4.318,
-        "turns": 10,
-        "geojson": null
+        "turns": 10
       },
       "moto": {
         "lengthKm": 4.348,
-        "turns": 10,
-        "geojson": null
+        "turns": 10
       }
     }
   },
@@ -165,8 +151,7 @@
     "layouts": {
       "gp": {
         "lengthKm": 7.004,
-        "turns": 19,
-        "geojson": null
+        "turns": 19
       }
     }
   },
@@ -178,8 +163,7 @@
     "layouts": {
       "gp": {
         "lengthKm": 4.381,
-        "turns": 14,
-        "geojson": null
+        "turns": 14
       }
     }
   },
@@ -191,8 +175,7 @@
     "layouts": {
       "gp": {
         "lengthKm": 5.793,
-        "turns": 11,
-        "geojson": null
+        "turns": 11
       }
     }
   },
@@ -204,8 +187,7 @@
     "layouts": {
       "gp": {
         "lengthKm": 5.47,
-        "turns": null,
-        "geojson": null
+        "turns": null
       }
     }
   },
@@ -217,8 +199,7 @@
     "layouts": {
       "gp": {
         "lengthKm": 6.003,
-        "turns": 20,
-        "geojson": null
+        "turns": 20
       }
     }
   },
@@ -230,8 +211,7 @@
     "layouts": {
       "gp": {
         "lengthKm": 5.338,
-        "turns": 14,
-        "geojson": null
+        "turns": 14
       }
     }
   },
@@ -243,8 +223,7 @@
     "layouts": {
       "gp": {
         "lengthKm": 4.94,
-        "turns": 19,
-        "geojson": null
+        "turns": 19
       }
     }
   },
@@ -256,13 +235,11 @@
     "layouts": {
       "gp": {
         "lengthKm": 5.513,
-        "turns": 20,
-        "geojson": null
+        "turns": 20
       },
       "moto": {
         "lengthKm": 5.513,
-        "turns": 20,
-        "geojson": null
+        "turns": 20
       }
     }
   },
@@ -274,8 +251,7 @@
     "layouts": {
       "gp": {
         "lengthKm": 4.304,
-        "turns": 17,
-        "geojson": null
+        "turns": 17
       }
     }
   },
@@ -287,8 +263,7 @@
     "layouts": {
       "gp": {
         "lengthKm": 4.309,
-        "turns": 15,
-        "geojson": null
+        "turns": 15
       }
     }
   },
@@ -300,8 +275,7 @@
     "layouts": {
       "gp": {
         "lengthKm": 6.201,
-        "turns": 17,
-        "geojson": null
+        "turns": 17
       }
     }
   },
@@ -313,13 +287,11 @@
     "layouts": {
       "gp": {
         "lengthKm": 5.419,
-        "turns": 16,
-        "geojson": null
+        "turns": 16
       },
       "moto": {
         "lengthKm": 5.38,
-        "turns": 16,
-        "geojson": null
+        "turns": 16
       }
     }
   },
@@ -331,8 +303,7 @@
     "layouts": {
       "gp": {
         "lengthKm": 5.281,
-        "turns": 16,
-        "geojson": null
+        "turns": 16
       }
     }
   },
@@ -344,8 +315,7 @@
     "layouts": {
       "moto": {
         "lengthKm": 4.554,
-        "turns": 12,
-        "geojson": null
+        "turns": 12
       }
     }
   },
@@ -357,8 +327,7 @@
     "layouts": {
       "moto": {
         "lengthKm": null,
-        "turns": null,
-        "geojson": null
+        "turns": null
       }
     }
   },
@@ -370,8 +339,7 @@
     "layouts": {
       "moto": {
         "lengthKm": null,
-        "turns": null,
-        "geojson": null
+        "turns": null
       }
     }
   },
@@ -383,8 +351,7 @@
     "layouts": {
       "moto": {
         "lengthKm": 4.423,
-        "turns": 13,
-        "geojson": null
+        "turns": 13
       }
     }
   },
@@ -396,8 +363,7 @@
     "layouts": {
       "moto": {
         "lengthKm": 4.185,
-        "turns": 14,
-        "geojson": null
+        "turns": 14
       }
     }
   },
@@ -409,8 +375,7 @@
     "layouts": {
       "moto": {
         "lengthKm": 5.245,
-        "turns": 15,
-        "geojson": null
+        "turns": 15
       }
     }
   },
@@ -422,8 +387,7 @@
     "layouts": {
       "moto": {
         "lengthKm": 4.657,
-        "turns": 14,
-        "geojson": null
+        "turns": 14
       }
     }
   },
@@ -435,8 +399,7 @@
     "layouts": {
       "moto": {
         "lengthKm": 4.542,
-        "turns": 18,
-        "geojson": null
+        "turns": 18
       }
     }
   },
@@ -448,8 +411,7 @@
     "layouts": {
       "moto": {
         "lengthKm": 3.671,
-        "turns": 13,
-        "geojson": null
+        "turns": 13
       }
     }
   },
@@ -461,8 +423,7 @@
     "layouts": {
       "moto": {
         "lengthKm": 5.403,
-        "turns": 14,
-        "geojson": null
+        "turns": 14
       }
     }
   },
@@ -474,8 +435,7 @@
     "layouts": {
       "moto": {
         "lengthKm": 4.226,
-        "turns": 16,
-        "geojson": null
+        "turns": 16
       }
     }
   },
@@ -487,8 +447,7 @@
     "layouts": {
       "moto": {
         "lengthKm": 5.077,
-        "turns": 17,
-        "geojson": null
+        "turns": 17
       }
     }
   },
@@ -500,8 +459,7 @@
     "layouts": {
       "moto": {
         "lengthKm": 4.801,
-        "turns": 14,
-        "geojson": null
+        "turns": 14
       }
     }
   },
@@ -513,8 +471,7 @@
     "layouts": {
       "moto": {
         "lengthKm": 5.543,
-        "turns": 15,
-        "geojson": null
+        "turns": 15
       }
     }
   },
@@ -526,8 +483,7 @@
     "layouts": {
       "moto": {
         "lengthKm": 4.31,
-        "turns": 17,
-        "geojson": null
+        "turns": 17
       }
     }
   },
@@ -539,8 +495,7 @@
     "layouts": {
       "moto": {
         "lengthKm": null,
-        "turns": null,
-        "geojson": null
+        "turns": null
       }
     }
   },
@@ -552,8 +507,7 @@
     "layouts": {
       "moto": {
         "lengthKm": 4.005,
-        "turns": 14,
-        "geojson": null
+        "turns": 14
       }
     }
   },
@@ -565,8 +519,7 @@
     "layouts": {
       "gp": {
         "lengthKm": 4.909,
-        "turns": 19,
-        "geojson": null
+        "turns": 19
       }
     }
   },
@@ -578,8 +531,7 @@
     "layouts": {
       "gp": {
         "lengthKm": 13.626,
-        "turns": 38,
-        "geojson": null
+        "turns": 38
       }
     }
   },
@@ -591,8 +543,7 @@
     "layouts": {
       "gp": {
         "lengthKm": 4.563,
-        "turns": 16,
-        "geojson": null
+        "turns": 16
       }
     }
   }

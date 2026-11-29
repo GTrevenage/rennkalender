@@ -8,7 +8,8 @@ data/
   seasons.json           aktuelle Saison + welche Serien angezeigt werden
   series.json            Name, Farbe, Punkteschema je Serie
   circuits.json          alle Strecken (einmal), mit Zeitzone und Layouts
-  layouts/               SVG/GeoJSON der Strecken
+  layouts.json           Streckenumrisse als SVG-Pfade (erzeugt, nicht von Hand bearbeiten)
+  layouts/               Lizenz und Anleitung zu den Layouts
   2027/
     f1/ motogp/ wec/
       calendar.json      Rennwochenenden

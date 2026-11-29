@@ -10,13 +10,15 @@ const ISO = /^\d{4}-\d{2}-\d{2}$/;
 const seasons = await load('seasons.json');
 const series = await load('series.json');
 const circuits = await load('circuits.json');
+const layouts = await load('layouts.json').catch(() => ({}));
+for (const id of Object.keys(layouts)) if (!circuits[id]) errors.push(`layouts.json: unbekannte Strecke ${id}`);
 
 for (const [id, c] of Object.entries(circuits)) {
   if (!c.timezone) errors.push(`Strecke ${id}: timezone fehlt`);
   else { try { new Intl.DateTimeFormat('de', { timeZone: c.timezone }); } catch { errors.push(`Strecke ${id}: ungültige Zeitzone ${c.timezone}`); } }
+  if (!layouts[id]) warnings.push(`Strecke ${id}: Layout fehlt`);
   for (const [cfg, l] of Object.entries(c.layouts ?? {})) {
     if (l.lengthKm == null) warnings.push(`Strecke ${id}/${cfg}: Länge fehlt`);
-    if (l.geojson == null) warnings.push(`Strecke ${id}/${cfg}: Layout fehlt`);
   }
 }
 
