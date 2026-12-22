@@ -2,7 +2,8 @@
   "f1": {
     "name": "Formel 1",
     "short": "F1",
-    "color": "#e10600",
+    "color": "#d8261c",
+    "onColor": "#ffffff",
     "standings": [
       "drivers",
       "teams"
@@ -36,7 +37,8 @@
   "motogp": {
     "name": "MotoGP",
     "short": "MotoGP",
-    "color": "#f08c00",
+    "color": "#f2b705",
+    "onColor": "#161616",
     "standings": [
       "drivers",
       "teams"
@@ -76,7 +78,8 @@
   "wec": {
     "name": "WEC",
     "short": "WEC",
-    "color": "#1f6feb",
+    "color": "#1f3f94",
+    "onColor": "#ffffff",
     "source": "manual",
     "scoring": {
       "race": [

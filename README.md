@@ -24,7 +24,8 @@ JSON-Dateien dann nicht laden darf. Deshalb `npm run dev`.
 
 ```
 index.html             Grundgerüst der Seite
-css/base.css           Basis-Styles (das eigentliche Design kommt später)
+css/base.css           Design „Rennprogramm“
+assets/                Papiertextur und Schriften (SIL Open Font License)
 js/main.js             Start, Zustand, Router (#/kalender, #/rennen/<id>, #/teams, #/wertung/<serie>)
 js/lib/                Logik ohne DOM: Daten laden, Datum, Wertung, .ics-Export
 js/views/              Ansichten: Kalender, Detail, Teams, Wertung, Saisonband
@@ -59,7 +60,7 @@ vorlagen/workflows/    GitHub-Actions-Vorlagen (vor dem ersten Push nach .github
 - [x] WEC: Punkteregeln (6 h / 8–10 h / Le Mans, Hyperpole, beste 2 Autos je Hersteller) und Klassen Hypercar + LMGT3
 - [ ] WEC: LMGT3-Teams und Fahrercrews eintragen, sobald die Nennliste 2027 erscheint
 - [ ] MotoGP: Session-Zeiten pflegen
-- [ ] Design
+- [x] Design „Rennprogramm“ (Zeitungspapier, Schriften lokal in `assets/fonts`)
 
 Stand der Termine: offizielle Kalender von F1, MotoGP und FIA WEC, Ende November 2026 (teils vorläufig).
 Inoffizielles Fanprojekt, nicht mit den Serien verbunden.

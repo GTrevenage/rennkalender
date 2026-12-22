@@ -20,8 +20,27 @@ export function formatSession(isoDateTime, timeZone) {
   });
 }
 
+// Heutiges Datum als JJJJ-MM-TT in der Zeitzone des Nutzers
+export function today(now = new Date()) {
+  const p = (n) => String(n).padStart(2, '0');
+  return `${now.getFullYear()}-${p(now.getMonth() + 1)}-${p(now.getDate())}`;
+}
+
+// Ganze Kalendertage bis zum Datum (0 = heute oder schon vorbei)
 export function daysUntil(iso, now = new Date()) {
-  return Math.max(0, Math.ceil((day(iso) - now) / 864e5));
+  return Math.max(0, Math.round((day(iso) - day(today(now))) / 864e5));
+}
+
+export function countdown(iso, now = new Date()) {
+  const n = daysUntil(iso, now);
+  return n === 0 ? 'Läuft' : n === 1 ? '1 Tag' : `${n} Tage`;
+}
+
+// Zeitverschiebung einer Zeitzone am angegebenen Tag, z. B. "UTC+3"
+export function utcOffset(timeZone, iso) {
+  const part = new Intl.DateTimeFormat('en', { timeZone, timeZoneName: 'shortOffset' })
+    .formatToParts(day(iso)).find((p) => p.type === 'timeZoneName').value;
+  return part.replace('GMT', 'UTC');
 }
 
 // Überschneiden sich zwei Wochenenden (inklusive Randtage)?

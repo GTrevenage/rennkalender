@@ -2,7 +2,6 @@
 // Routen: #/kalender  #/rennen/<id>  #/teams  #/wertung/<serie>[/<klasse>]
 import { loadSeason } from './lib/data.js';
 import { render, html } from './lib/dom.js';
-import { daysUntil, formatRange } from './lib/dates.js';
 import { toIcs } from './lib/ics.js';
 import { calendarView } from './views/calendar.js';
 import { detailView } from './views/detail.js';
@@ -19,16 +18,12 @@ const store = {
 let model;
 const state = { active: [] };
 
-function renderChips() {
-  render($('chips'), html`${Object.keys(model.perSeries).map((s) => html`<button type="button" class="chip" data-s="${s}" aria-pressed="${state.active.includes(s)}" style="--c:${model.series[s].color}"><i></i>${model.series[s].name}</button>`)}`);
-}
+let calendarScroll = 0; // Scrollposition der Startseite, damit man nach einer Detailseite dort weiterliest
+let lastPage = null;
 
-function renderNext() {
-  const now = new Date().toISOString().slice(0, 10);
-  const n = model.events.find((e) => state.active.includes(e.series) && e.end >= now);
-  render($('next'), n
-    ? html`<span class="mute">Nächstes Wochenende · ${model.series[n.series].short}</span><b>${daysUntil(n.start) === 0 ? 'Jetzt' : `in ${daysUntil(n.start)} Tagen`}</b><a href="#/rennen/${n.id}">${n.name}, ${formatRange(n.start, n.end)}</a>`
-    : html`<span class="mute">Saison beendet</span>`);
+function drawBand() {
+  const svg = $('timeline');
+  if (svg) drawTimeline(svg, model, state.active);
 }
 
 function route() {
@@ -39,14 +34,11 @@ function route() {
   else if (page === 'teams') render(view, teamsView(model, state));
   else if (page === 'wertung') render(view, standingsView(model, model.perSeries[arg] ? arg : state.active[0], arg2));
   else render(view, calendarView(model, state));
-  if (page === 'rennen') window.scrollTo(0, 0);
-}
-
-function refresh() {
-  renderChips();
-  renderNext();
-  drawTimeline($('timeline'), model, state.active);
-  route();
+  drawBand();
+  if (page === 'rennen' || (lastPage && page !== lastPage)) {
+    window.scrollTo(0, page === 'kalender' && lastPage === 'rennen' ? calendarScroll : 0);
+  }
+  lastPage = page;
 }
 
 async function boot() {
@@ -62,15 +54,17 @@ async function boot() {
   state.active = store.get('active', Object.keys(model.perSeries)).filter((s) => model.perSeries[s]);
   if (!state.active.length) state.active = Object.keys(model.perSeries);
 
-  $('chips').addEventListener('click', (e) => {
-    const b = e.target.closest('.chip');
-    if (!b) return;
-    const s = b.dataset.s;
+  // Serienfilter: die Buttons werden bei jeder Änderung neu gezeichnet, darum hängt der Listener an #view
+  $('view').addEventListener('click', (e) => {
+    if (lastPage === 'kalender' && e.target.closest('a')) calendarScroll = window.scrollY;
+    const s = e.target.closest('.chip')?.dataset.s;
+    if (!s) return;
     const next = state.active.includes(s) ? state.active.filter((x) => x !== s) : [...state.active, s];
     if (!next.length) return;
     state.active = Object.keys(model.perSeries).filter((x) => next.includes(x));
     store.set('active', state.active);
-    refresh();
+    route();
+    document.querySelector(`.chip[data-s="${s}"]`)?.focus();
   });
   $('view').addEventListener('click', (e) => {
     if (e.target.id !== 'ics') return;
@@ -79,9 +73,9 @@ async function boot() {
     a.click();
     URL.revokeObjectURL(a.href);
   });
-  new ResizeObserver(() => drawTimeline($('timeline'), model, state.active)).observe($('timeline'));
+  new ResizeObserver(drawBand).observe($('view'));
   addEventListener('hashchange', route);
-  refresh();
+  route();
 }
 
 boot();

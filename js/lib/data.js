@@ -13,7 +13,8 @@ export async function loadSeason(year, base = 'data') {
     get(`${base}/seasons.json`), get(`${base}/series.json`), get(`${base}/circuits.json`),
     get(`${base}/layouts.json`).catch(() => ({})),
   ]);
-  const perSeries = {};
+  // Reihenfolge der Serien festlegen, bevor die Dateien parallel (und beliebig schnell) eintreffen
+  const perSeries = Object.fromEntries(seasons.series.map((s) => [s, null]));
   await Promise.all(seasons.series.map(async (s) => {
     const dir = `${base}/${year}/${s}`;
     const [calendar, teams, results] = await Promise.all([

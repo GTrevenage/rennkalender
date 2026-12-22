@@ -3,31 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e7dec8">
   <title>Rennkalender</title>
+  <link rel="preload" href="assets/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/base.css">
 </head>
 <body>
-  <header class="top">
-    <div class="wrap">
-      <div class="head">
-        <div>
-          <p class="mute">Formel 1 · MotoGP · WEC</p>
-          <h1>Rennkalender <span id="year"></span></h1>
-        </div>
-        <div class="next" id="next"></div>
-      </div>
-      <div class="chips" id="chips"></div>
-      <svg id="timeline" class="timeline" role="img" aria-label="Saisonübersicht"></svg>
+  <header class="masthead wrap">
+    <div class="masthead-main">
+      <a class="title" href="#/kalender">Rennkalender <span id="year"></span></a>
+      <nav class="tabs" aria-label="Hauptnavigation">
+        <a href="#/kalender" data-page="kalender">Kalender</a>
+        <a href="#/teams" data-page="teams">Teams</a>
+        <a href="#/wertung" data-page="wertung">Wertung</a>
+      </nav>
     </div>
+    <p class="strap"><span>Inoffizielles Fan-Programm</span><span>Formel 1 · MotoGP · WEC</span></p>
   </header>
-  <main class="wrap">
-    <nav class="tabs">
-      <a href="#/kalender" data-page="kalender">Kalender</a>
-      <a href="#/teams" data-page="teams">Teams</a>
-      <a href="#/wertung" data-page="wertung">Wertung</a>
-    </nav>
-    <section id="view"><p class="mute">Lade Daten …</p></section>
-  </main>
+  <main class="wrap" id="view"><p class="mute">Lade Daten …</p></main>
   <footer class="wrap mute small">
     Inoffizielles Fanprojekt. Termine vorläufig, Änderungen durch die Serien möglich.
     Streckenlayouts: <a href="https://github.com/bacinger/f1-circuits">f1-circuits</a> von Tomislav Bacinger (MIT-Lizenz)

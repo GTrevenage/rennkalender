@@ -8,9 +8,9 @@
     "start": "2027-03-12",
     "end": "2027-03-14",
     "format": "sprint",
-    "status": "scheduled",
+    "status": "tentative",
     "notes": [
-      "__ME__"
+      "Unter Vorbehalt wegen der Lage im Nahen Osten"
     ],
     "sessions": []
   },
@@ -23,9 +23,9 @@
     "start": "2027-03-19",
     "end": "2027-03-21",
     "format": "standard",
-    "status": "scheduled",
+    "status": "tentative",
     "notes": [
-      "__ME__"
+      "Unter Vorbehalt wegen der Lage im Nahen Osten"
     ],
     "sessions": []
   },
@@ -306,9 +306,9 @@
     "start": "2027-12-03",
     "end": "2027-12-05",
     "format": "sprint",
-    "status": "scheduled",
+    "status": "tentative",
     "notes": [
-      "__ME__"
+      "Unter Vorbehalt wegen der Lage im Nahen Osten"
     ],
     "sessions": []
   },
@@ -321,9 +321,9 @@
     "start": "2027-12-10",
     "end": "2027-12-12",
     "format": "sprint",
-    "status": "scheduled",
+    "status": "tentative",
     "notes": [
-      "__ME__"
+      "Unter Vorbehalt wegen der Lage im Nahen Osten"
     ],
     "sessions": []
   }

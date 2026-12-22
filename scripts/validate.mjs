@@ -41,6 +41,7 @@ for (const year of seasons.seasons) {
       ids.add(ev.id); evIds.add(ev.id);
       if (ev.round !== i + 1) errors.push(`${where}: Runde ${ev.round} statt ${i + 1}`);
       if (!ISO.test(ev.start) || !ISO.test(ev.end)) errors.push(`${where}: Datum nicht im Format JJJJ-MM-TT`);
+      for (const n of ev.notes ?? []) if (/^__.*__$/.test(n)) errors.push(`${where}: Platzhalter ${n} im Hinweistext`);
       if (ev.end < ev.start) errors.push(`${where}: Ende vor Start`);
       if (i && ev.start < cal[i - 1].start) errors.push(`${where}: Reihenfolge stimmt nicht`);
       const c = circuits[ev.circuit];
