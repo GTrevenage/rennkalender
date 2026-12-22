@@ -41,6 +41,8 @@ Zeit des Besuchers und in Ortszeit an.
 
 ## results.json
 
+Am einfachsten über die Eingabeseite (`npm run dev`, dann `/eingabe.html`). Von Hand geht es so:
+
 ```jsonc
 {
   "motogp-2027-01-buriram": {

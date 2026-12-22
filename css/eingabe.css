@@ -1,0 +1,25 @@
+/* Nur für die lokale Eingabeseite */
+main { gap: 28px; }
+.fields { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: end; }
+.fields label { display: grid; gap: 4px; font: 800 12px/1.4 Archivo, sans-serif; text-transform: uppercase; letter-spacing: .08em; }
+.fields .race { flex: 1 1 340px; }
+input, select { min-height: 44px; width: 100%; padding: 0 10px; border: var(--thin); border-radius: 0; background: #f2ede2; color: var(--ink); font: 16px Archivo, sans-serif; }
+.list { margin: 0; padding: 0; list-style: none; border-bottom: 6px solid var(--ink); }
+.entry { display: grid; grid-template-columns: 44px minmax(0, 1fr) minmax(0, 260px) auto auto; gap: 8px 10px; align-items: center; padding: 8px 0; border-top: var(--thin); }
+.entry.crew { grid-template-columns: 44px 80px minmax(0, 1fr) minmax(0, 200px) auto auto; }
+.entry.over { background: rgb(22 22 22 / .12); }
+.pos { font: 400 24px/44px var(--head); text-align: center; cursor: grab; }
+.dnf { display: flex; align-items: center; gap: 6px; min-height: 44px; font-weight: 600; font-size: 14px; }
+.dnf input { width: 20px; min-height: 20px; accent-color: var(--ink); }
+.tools { display: flex; gap: 4px; }
+.tools button { width: 44px; height: 44px; border: var(--thin); background: none; color: var(--ink); font: 700 18px Archivo, sans-serif; cursor: pointer; }
+.tools button:disabled { opacity: .3; cursor: default; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.save { background: var(--ink); color: var(--paper); }
+#msg { font-weight: 600; white-space: pre-line; }
+#msg.bad { color: var(--red); }
+@media (max-width: 760px) {
+  .entry, .entry.crew { grid-template-columns: 44px minmax(0, 1fr) auto; }
+  .entry > :not(.pos) { grid-column: 2 / -1; }
+  .entry > .dnf { grid-column: 2; } .entry > .tools { grid-column: 3; }
+}

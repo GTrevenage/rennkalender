@@ -20,12 +20,20 @@ npm run build:layouts  # Streckenumrisse aus quellen/ (f1-circuits + OpenStreetM
 Die Seite einfach per Doppelklick als Datei zu öffnen klappt nicht, weil der Browser
 JSON-Dateien dann nicht laden darf. Deshalb `npm run dev`.
 
+## Ergebnisse eintragen (MotoGP, WEC)
+
+`npm run dev` starten und http://localhost:5173/eingabe.html öffnen: Rennen wählen, Fahrer in
+Zielreihenfolge bringen, speichern. Danach wie gewohnt mit Git hochladen.
+Auf der veröffentlichten Website ist das Eintragen abgeschaltet.
+
 ## Aufbau
 
 ```
 index.html             Grundgerüst der Seite
 css/base.css           Design „Rennprogramm“
 assets/                Papiertextur und Schriften (SIL Open Font License)
+eingabe.html           lokale Eingabeseite für Ergebnisse (js/eingabe.js)
+manifest.webmanifest   macht die Website als App installierbar
 js/main.js             Start, Zustand, Router (#/kalender, #/rennen/<id>, #/teams, #/wertung/<serie>)
 js/lib/                Logik ohne DOM: Daten laden, Datum, Wertung, .ics-Export
 js/views/              Ansichten: Kalender, Detail, Teams, Wertung, Saisonband
