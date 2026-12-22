@@ -109,6 +109,15 @@ async function main() {
     };
   }
 
+  // Fertige Runden aus OSM-Relationen (z. B. Le Mans: führt über Landstraßen, daher nicht automatisch auffindbar).
+  // Die Punkte beginnen an Start/Ziel und laufen in Fahrtrichtung.
+  const loops = JSON.parse(await readFile(join(root, 'scripts', 'osm-loops.json'), 'utf8'));
+  for (const [id, loop] of Object.entries(loops)) {
+    if (!missing.includes(id)) continue;
+    layouts[id] = { ...toPath(loop.points), config: 'gp', sourceName: circuits[id].name, sourceLengthKm: loop.lengthKm, source: 'osm' };
+    missing.splice(missing.indexOf(id), 1);
+  }
+
   // Quelle 2: OpenStreetMap für alles, was noch fehlt
   const osm = await loadOsm();
   if (!osm.length) console.log('Keine OSM-Daten in quellen/osm/ – nur f1-circuits verwendet.');

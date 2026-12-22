@@ -16,12 +16,26 @@ läuft über GitHub Pages (Repo `GTrevenage/rennkalender`).
 
 - **Reines HTML, CSS und JavaScript (ES-Module), kein Build-Schritt, keine Abhängigkeiten.**
   Keine npm-Pakete, Frameworks oder Bundler einführen, ohne vorher zu fragen.
-- **Erst das Gerüst und die Daten, Design zum Schluss.** `css/base.css` ist bewusst schlicht;
-  größere Design-Arbeit nur, wenn ausdrücklich gewünscht.
 - Logik ohne DOM gehört nach `js/lib/`, Ansichten nach `js/views/`. Routing steckt in `js/main.js`
   (`#/kalender`, `#/rennen/<id>`, `#/teams`, `#/wertung/<serie>[/<klasse>]`).
 - Wertungen werden im Browser berechnet (`js/lib/standings.js`), nie von Hand in die Daten schreiben.
 - Keine offiziellen Grafiken oder Logos der Serien verwenden (geschützt).
+
+## Design „Rennprogramm“
+
+Die Seite sieht aus wie ein gedrucktes Programmheft auf Zeitungspapier. Neue Ansichten in diesem Stil bauen,
+größere Änderungen am Look vorher absprechen.
+
+- Alles steht in `css/base.css`; Farben und Schriften als CSS-Variablen unter `:root` (`--paper`, `--ink`, `--mute`, `--head`).
+- Schriften: Anton für Überschriften und große Zahlen, Archivo für Text. Sie liegen lokal in `assets/fonts/`,
+  nichts von Google-Servern laden.
+- Serienfarben kommen aus `data/series.json` (`color`, dazu `onColor` für Schrift darauf) und werden über
+  `seriesVars()` als `--c` und `--on` gesetzt, nicht fest ins CSS schreiben. Sparsam einsetzen:
+  vollflächig nur im Header der Startseite und bei den Team-Überschriften (Klasse `druck`).
+- Schwarze Linien statt Schatten, keine runden Ecken (Ausnahme: Rundennummer), Tabellen auf aufgehelltem Papier.
+- Bewusst nur ein helles Design, kein Dunkelmodus.
+- Wiederverwendbare Bausteine (Serien-Label, Rundennummer, Strecken, Filter) stehen in `js/views/parts.js`.
+- Muss auf dem Handy funktionieren: bei 375 px Breite prüfen, die Seite darf nicht seitlich scrollen.
 
 ## Befehle (Node.js ab 20)
 

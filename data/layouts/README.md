@@ -26,3 +26,6 @@ f1-circuits hat Vorrang. OpenStreetMap füllt die Strecken, die dort fehlen.
   Boxengassen, Kartbahnen und Motocross-Strecken werden ignoriert (`scripts/lib-osm.mjs`).
 
 Keine offiziellen Grafiken der Serien verwenden, die sind geschützt.
+- **Fertige Runde:** Führt eine Strecke über normale Straßen (wie Le Mans), findet das Skript sie nicht selbst.
+  Dann die Punkte der passenden OSM-Relation in `scripts/osm-loops.json` eintragen
+  (Reihenfolge in Fahrtrichtung, erster und letzter Punkt = Start/Ziel).

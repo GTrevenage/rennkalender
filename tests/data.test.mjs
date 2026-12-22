@@ -49,5 +49,6 @@ test('Layouts: Umriss im Rahmen, Motorrad-Variante als geliehen markiert', async
   const m = await realModel();
   assert.equal(m.byId['f1-2027-10-silverstone'].shape.borrowed, false);
   assert.equal(m.byId['motogp-2027-13-silverstone'].shape.borrowed, true);
-  assert.equal(m.byId['wec-2027-05-le-mans'].shape, null);
+  assert.ok(m.byId['wec-2027-05-le-mans'].shape.start);
+  assert.equal(m.byId['motogp-2027-21-adelaide'].shape, null);
 });
